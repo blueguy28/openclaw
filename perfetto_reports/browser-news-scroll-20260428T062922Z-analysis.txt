@@ -1,0 +1,36 @@
+serial=R3CX80PS25K
+browser_package=com.android.chrome
+url=https://m.yna.co.kr/
+trace_path=/home/user/.openclaw/workspace/perfetto_traces/browser-news-scroll-20260428T062922Z.perfetto-trace
+scroll_window_ns=2851810280000000..2851814090000000
+frame_count=891
+dropped_frame_count=2
+late_present_count=889
+janky_count=891
+avg_frame_dur_ms=11.751
+max_frame_dur_ms=16.782
+present_type_counts={"Late Present": 889, "Dropped Frame": 2}
+jank_type_counts={"Display HAL": 4, "Dropped Frame": 2, "SurfaceFlinger Stuffing": 676, "App Deadline Missed, SurfaceFlinger Stuffing": 209}
+browser_layer_counts={"TX - com.android.chrome/ChromeChildSurface#2632": 445}
+top_sched=
+  [unknown] pid=0 running_ms=17193.466 slices=17045
+  com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:18 pid=15213 running_ms=1803.8 slices=5149
+  /system/bin/surfaceflinger pid=1953 running_ms=1612.905 slices=6010
+  com.android.chrome:privileged_process0 pid=11284 running_ms=1171.606 slices=8438
+  system_server pid=2714 running_ms=631.148 slices=3783
+  /vendor/bin/hw/vendor.qti.hardware.display.composer-service pid=1820 running_ms=576.869 slices=1935
+  com.android.chrome pid=9523 running_ms=444.23 slices=2434
+  crtc_commit:203 pid=1303 running_ms=417.823 slices=1390
+  /system/bin/traced_probes pid=2229 running_ms=279.012 slices=122
+  crtc_event:203 pid=1304 running_ms=167.511 slices=1204
+top_slices=
+  [unknown] / [unknown] total_dur_ms=30067.753 slice_count=6762
+  /vendor/bin/hw/vendor.qti.hardware.display.composer-service / vendor.qti.hard total_dur_ms=16733.115 slice_count=8010
+  /system/bin/surfaceflinger / surfaceflinger total_dur_ms=15080.876 slice_count=34960
+  crtc_commit:203 / crtc_commit:203 total_dur_ms=11041.903 slice_count=9763
+  cmd / cmd total_dur_ms=1563.922 slice_count=36
+  /vendor/bin/hw/vendor.qti.hardware.display.composer-service / binder:1820_1 total_dur_ms=1003.957 slice_count=9372
+  system_server / binder:2714_E total_dur_ms=801.854 slice_count=178
+  system_server / binder:2714_6 total_dur_ms=784.116 slice_count=153
+  system_server / InputDispatcher total_dur_ms=661.495 slice_count=7473
+  com.android.chrome / .android.chrome total_dur_ms=582.146 slice_count=1818

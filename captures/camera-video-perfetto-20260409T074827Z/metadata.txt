@@ -1,0 +1,11 @@
+serial=R3CX80PS25K
+base=camera-video-perfetto-20260409T074827Z
+start_utc=2026-04-09T07:48:27+00:00
+host_screenrecord_pid=76209
+host_perfetto_pid=76217
+launch_monotonic_before=1775720912.447746578
+launch_monotonic_after=1775720912.705831468
+video_path=captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.mp4
+trace_path=captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.perfetto-trace
+perfetto_stdout=/tmp/camera-video-perfetto-20260409T074827Z.perfetto.stdout
+perfetto_stderr=/tmp/camera-video-perfetto-20260409T074827Z.perfetto.stderr

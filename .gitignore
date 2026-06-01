@@ -1,0 +1,5 @@
+perfetto_traces/
+captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.perfetto-trace
+cuj-01-unlock-home-20260324-144123.pftrace
+perfetto_reports/cuj-13-browser-20260326-164835.sqlite
+perfetto_reports/cuj-19-calculator_clk1g_20260326-175243.sqlite

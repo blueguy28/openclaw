@@ -1,0 +1,2 @@
+process_name,slice_name,start_ts_ns,end_ts_ns,wall_duration_ns,wall_duration_ms,track_type,track_name
+com.sec.android.app.launcher,launching: com.sec.android.app.launcher,84437668028231,84437688437918,20409687,20.41,atrace_async_slice,launching: com.sec.android.app.launcher

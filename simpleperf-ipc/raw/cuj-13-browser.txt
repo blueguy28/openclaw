@@ -1,0 +1,7 @@
+Performance counter statistics:
+
+#         count  event_name     # count / runtime             
+  4,701,217,357  instructions   # 1.239049 cycles per instruction
+  5,825,039,886  cpu-cycles     # 0.072694 GHz                   
+
+Total test time: 10.014483 seconds.

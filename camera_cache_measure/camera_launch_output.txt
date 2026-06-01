@@ -1,0 +1,6 @@
+Starting: Intent { act=android.media.action.STILL_IMAGE_CAMERA }
+Status: ok
+LaunchState: UNKNOWN (0)
+Activity: com.sec.android.app.camera/.Camera
+WaitTime: 29
+Complete

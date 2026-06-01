@@ -1,0 +1,64 @@
+=== date ===
+2026-04-09T15:54:19+09:00
+=== adb devices ===
+List of devices attached
+R3CX80PS25K            device usb:1-9 product:pa2qsqw model:SM_S936U device:pa2q transport_id:1
+
+=== simpleperf location ===
+=== adb shell getprop model ===
+SM-S936U
+=== adb shell which cmd ===
+/system/bin/cmd
+=== adb shell which am ===
+/system/bin/am
+=== adb shell cmd uimode ===
+Currently running services:
+  AODManagerService
+  ChimeraManagerService
+  CocktailBarService
+  CustomFrequencyManagerService
+  DisplaySolution
+  DockObserver
+  HqmManagerService
+  ImsBase
+  IntelligentBatterySaverService
+  PkgPredictorService
+  PowerSolution_Framework_service
+  RealTimeTokenService
+  SEAMService
+  SatsService
+  SemContextEngineService
+  SemContinuityService
+  SemHwrsService
+  SemInputDeviceManagerService
+  SemService
+  SurfaceFlinger
+  SurfaceFlingerAIDL
+  SveService
+  VaultKeeperService
+  accessibility
+  account
+  activity
+  activity_task
+  adb
+  adservices_manager
+  advanced_protection
+  alarm
+  android.frameworks.cameraservice.service.ICameraService/default
+  android.frameworks.devicestate.IDeviceStateService/default
+  android.frameworks.location.altitude.IAltitudeService/default
+  android.frameworks.sensorservice.ISensorManager/default
+  android.frameworks.stats.IStats/default
+  android.frameworks.vibrator.IVibratorControlService/default
+  android.hardware.audio.core.IConfig/default
+  android.hardware.audio.core.IModule/bluetooth
+  android.hardware.audio.core.IModule/default
+  android.hardware.audio.core.IModule/r_submix
+  android.hardware.audio.core.IModule/usb
+  android.hardware.audio.effect.IFactory/default
+  android.hardware.biometrics.face.IFace/default
+  android.hardware.biometrics.fingerprint.IFingerprint/default
+  android.hardware.bluetooth.IBluetoothHci/default
+  android.hardware.boot.IBootControl/default
+  android.hardware.camera.provider.ICameraProvider/external/0
+  android.hardware.camera.provider.ICameraProvider/internal/0

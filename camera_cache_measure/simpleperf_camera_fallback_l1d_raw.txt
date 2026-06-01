@@ -1,0 +1,8 @@
+Performance counter statistics:
+
+#         count  event_name                      # count / runtime
+  1,069,544,016  armv8_pmuv3/l1d_cache/          # 13.348 M/sec 
+     36,326,740  armv8_pmuv3/l1d_cache_refill/   # 453.257 K/sec
+  1,069,702,746  raw-l1d-cache                   # 13.346 M/sec 
+
+Total test time: 10.013201 seconds.

@@ -1,0 +1,12 @@
+=== camera resolve ===
+priority=0 preferredOrder=0 match=0x108000 specificIndex=-1 isDefault=true
+com.sec.android.app.camera/.executor.AssistantActionActivity
+=== browser resolve ===
+priority=0 preferredOrder=0 match=0x208000 specificIndex=-1 isDefault=true
+com.android.chrome/com.google.android.apps.chrome.IntentDispatcher
+=== maps resolve ===
+priority=0 preferredOrder=0 match=0x208000 specificIndex=-1 isDefault=true
+com.google.android.apps.maps/com.google.android.maps.MapsActivity
+=== simpleperf sample ===
+simpleperf E cmd_stat.cpp:645] No threads to monitor. Try `simpleperf help stat` for help
+

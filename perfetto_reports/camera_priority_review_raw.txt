@@ -1,0 +1,406 @@
+
+================================================================================
+2026-04-09 video /home/user/.openclaw/workspace/captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.perfetto-trace
+
+## camera_main
+{'tid': 21675, 'thread_name': 'roid.app.camera', 'proc_name': 'com.sec.android.app.camera', 'pid': 21675, 'sched_slices': 733, 'running_ms': 208.639, 'min_prio': 100, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 208.639, 'runnable_ms': 20.782, 'unintr_ms': 6.953, 'sleep_ms': 7659.664}
+prio_hist_top:
+{'tid': 21675, 'thread_name': 'roid.app.camera', 'priority': 110, 'run_ms': 194.818}
+{'tid': 21675, 'thread_name': 'roid.app.camera', 'priority': 100, 'run_ms': 10.425}
+{'tid': 21675, 'thread_name': 'roid.app.camera', 'priority': 120, 'run_ms': 3.395}
+
+## camera_render
+{'tid': 21699, 'thread_name': 'RenderThread', 'proc_name': 'com.sec.android.app.camera', 'pid': 21675, 'sched_slices': 258, 'running_ms': 86.625, 'min_prio': 110, 'max_prio': 110, 'distinct_prio': 1, 'state_running_ms': 86.625, 'runnable_ms': 10.576, 'unintr_ms': 0.552, 'sleep_ms': 946.018}
+{'tid': 21771, 'thread_name': 'RenderThread', 'proc_name': 'com.sec.android.app.camera', 'pid': 21675, 'sched_slices': 2, 'running_ms': 0.134, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.134, 'runnable_ms': 0.084, 'unintr_ms': 0.0, 'sleep_ms': 4000.049}
+{'tid': 21753, 'thread_name': 'RenderThread', 'proc_name': 'com.sec.android.app.camera', 'pid': 21675, 'sched_slices': 2, 'running_ms': 0.101, 'min_prio': 110, 'max_prio': 110, 'distinct_prio': 1, 'state_running_ms': 0.101, 'runnable_ms': 0.024, 'unintr_ms': 0.0, 'sleep_ms': 0.028}
+prio_hist_top:
+{'tid': 21699, 'thread_name': 'RenderThread', 'priority': 110, 'run_ms': 86.625}
+{'tid': 21753, 'thread_name': 'RenderThread', 'priority': 110, 'run_ms': 0.101}
+{'tid': 21771, 'thread_name': 'RenderThread', 'priority': 120, 'run_ms': 0.134}
+
+## surface_main
+{'tid': 1953, 'thread_name': 'surfaceflinger', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 1752, 'running_ms': 686.673, 'min_prio': 97, 'max_prio': 97, 'distinct_prio': 1, 'state_running_ms': 686.673, 'runnable_ms': 30.195, 'unintr_ms': 1.078, 'sleep_ms': 7226.272}
+prio_hist_top:
+{'tid': 1953, 'thread_name': 'surfaceflinger', 'priority': 97, 'run_ms': 686.673}
+
+## surface_renderengine
+{'tid': 2043, 'thread_name': 'RenderEngine', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 767, 'running_ms': 319.552, 'min_prio': 97, 'max_prio': 97, 'distinct_prio': 1, 'state_running_ms': 319.552, 'runnable_ms': 14.503, 'unintr_ms': 0.022, 'sleep_ms': 7593.544}
+prio_hist_top:
+{'tid': 2043, 'thread_name': 'RenderEngine', 'priority': 97, 'run_ms': 319.552}
+
+## system_launch
+{'tid': 2975, 'thread_name': 'android.anim', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 331, 'running_ms': 41.469, 'min_prio': 116, 'max_prio': 116, 'distinct_prio': 1, 'state_running_ms': 41.469, 'runnable_ms': 52.194, 'unintr_ms': 0.0, 'sleep_ms': 3471.37}
+{'tid': 2995, 'thread_name': 'ActivityManager', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 129, 'running_ms': 17.421, 'min_prio': 116, 'max_prio': 118, 'distinct_prio': 2, 'state_running_ms': 17.421, 'runnable_ms': 13.479, 'unintr_ms': 0.011, 'sleep_ms': 7494.494}
+{'tid': 2996, 'thread_name': 'ActivityManager', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 14, 'running_ms': 2.822, 'min_prio': 118, 'max_prio': 118, 'distinct_prio': 1, 'state_running_ms': 2.822, 'runnable_ms': 10.04, 'unintr_ms': 0.0, 'sleep_ms': 181.838}
+{'tid': 2997, 'thread_name': 'ActivityManager', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 7, 'running_ms': 0.666, 'min_prio': 130, 'max_prio': 130, 'distinct_prio': 1, 'state_running_ms': 0.666, 'runnable_ms': 2.366, 'unintr_ms': 0.0, 'sleep_ms': 26.6}
+{'tid': 3381, 'thread_name': 'CameraService_w', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 20, 'running_ms': 0.419, 'min_prio': 116, 'max_prio': 116, 'distinct_prio': 1, 'state_running_ms': 0.419, 'runnable_ms': 4.992, 'unintr_ms': 0.0, 'sleep_ms': 6602.928}
+{'tid': 3000, 'thread_name': 'ActivityManager', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 8, 'running_ms': 0.257, 'min_prio': 130, 'max_prio': 130, 'distinct_prio': 1, 'state_running_ms': 0.257, 'runnable_ms': 1.883, 'unintr_ms': 0.0, 'sleep_ms': 34.539}
+prio_hist_top:
+{'tid': 2975, 'thread_name': 'android.anim', 'priority': 116, 'run_ms': 41.469}
+{'tid': 2995, 'thread_name': 'ActivityManager', 'priority': 118, 'run_ms': 17.389}
+{'tid': 2995, 'thread_name': 'ActivityManager', 'priority': 116, 'run_ms': 0.032}
+{'tid': 2996, 'thread_name': 'ActivityManager', 'priority': 118, 'run_ms': 2.822}
+{'tid': 2997, 'thread_name': 'ActivityManager', 'priority': 130, 'run_ms': 0.666}
+{'tid': 3000, 'thread_name': 'ActivityManager', 'priority': 130, 'run_ms': 0.257}
+{'tid': 3381, 'thread_name': 'CameraService_w', 'priority': 116, 'run_ms': 0.419}
+
+## system_renderthread
+{'tid': 18985, 'thread_name': 'RenderThread', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 1, 'running_ms': 0.025, 'min_prio': 116, 'max_prio': 116, 'distinct_prio': 1, 'state_running_ms': 0.025, 'runnable_ms': 0.013, 'unintr_ms': 0.0, 'sleep_ms': -0.0}
+prio_hist_top:
+{'tid': 18985, 'thread_name': 'RenderThread', 'priority': 116, 'run_ms': 0.025}
+
+## cameraserver
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 1334, 'running_ms': 171.556, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 171.556, 'runnable_ms': 103.409, 'unintr_ms': 0.0, 'sleep_ms': 7539.619}
+{'tid': 21750, 'thread_name': 'CDU-20-FramePro', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 1064, 'running_ms': 82.83, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 82.83, 'runnable_ms': 203.763, 'unintr_ms': 0.0, 'sleep_ms': 7535.003}
+{'tid': 12266, 'thread_name': 'binder:2271_5', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 549, 'running_ms': 82.046, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 82.046, 'runnable_ms': 40.95, 'unintr_ms': 0.103, 'sleep_ms': 6464.814}
+{'tid': 21748, 'thread_name': 'C3Dev-20-ReqQue', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 123, 'running_ms': 44.64, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 2, 'state_running_ms': 44.64, 'runnable_ms': 2.617, 'unintr_ms': 0.0, 'sleep_ms': 7712.787}
+{'tid': 21747, 'thread_name': 'C3Dev-20-Status', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 93, 'running_ms': 3.221, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.221, 'runnable_ms': 16.732, 'unintr_ms': 0.0, 'sleep_ms': 7681.877}
+{'tid': 22159, 'thread_name': 'PolicyCheckingT', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 18, 'running_ms': 0.879, 'min_prio': 120, 'max_prio': 130, 'distinct_prio': 2, 'state_running_ms': 0.879, 'runnable_ms': 2.653, 'unintr_ms': 0.0, 'sleep_ms': 6370.557}
+{'tid': 32012, 'thread_name': 'binder:2271_9', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 23, 'running_ms': 0.828, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 2, 'state_running_ms': 0.828, 'runnable_ms': 2.858, 'unintr_ms': 0.0, 'sleep_ms': 6604.939}
+{'tid': 2335, 'thread_name': 'binder:2271_1', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 3, 'running_ms': 0.106, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.106, 'runnable_ms': 0.507, 'unintr_ms': 0.0, 'sleep_ms': 576.168}
+{'tid': 21749, 'thread_name': 'CameraServiceWa', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 1, 'running_ms': 0.018, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.018, 'runnable_ms': 0.025, 'unintr_ms': 0.0, 'sleep_ms': -0.0}
+{'tid': 2336, 'thread_name': 'binder:2271_2', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 2, 'running_ms': 0.009, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.009, 'runnable_ms': 0.616, 'unintr_ms': 0.0, 'sleep_ms': 40.224}
+prio_hist_top:
+{'tid': 2335, 'thread_name': 'binder:2271_1', 'priority': 120, 'run_ms': 0.106}
+{'tid': 2336, 'thread_name': 'binder:2271_2', 'priority': 120, 'run_ms': 0.009}
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'priority': 120, 'run_ms': 167.301}
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'priority': 98, 'run_ms': 2.115}
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'priority': 112, 'run_ms': 1.844}
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'priority': 110, 'run_ms': 0.297}
+{'tid': 12266, 'thread_name': 'binder:2271_5', 'priority': 120, 'run_ms': 77.251}
+{'tid': 12266, 'thread_name': 'binder:2271_5', 'priority': 98, 'run_ms': 3.491}
+{'tid': 12266, 'thread_name': 'binder:2271_5', 'priority': 112, 'run_ms': 0.961}
+{'tid': 12266, 'thread_name': 'binder:2271_5', 'priority': 110, 'run_ms': 0.343}
+{'tid': 21747, 'thread_name': 'C3Dev-20-Status', 'priority': 120, 'run_ms': 3.221}
+{'tid': 21748, 'thread_name': 'C3Dev-20-ReqQue', 'priority': 98, 'run_ms': 44.283}
+{'tid': 21748, 'thread_name': 'C3Dev-20-ReqQue', 'priority': 120, 'run_ms': 0.357}
+{'tid': 21749, 'thread_name': 'CameraServiceWa', 'priority': 120, 'run_ms': 0.018}
+{'tid': 21750, 'thread_name': 'CDU-20-FramePro', 'priority': 120, 'run_ms': 82.83}
+{'tid': 22159, 'thread_name': 'PolicyCheckingT', 'priority': 130, 'run_ms': 0.808}
+{'tid': 22159, 'thread_name': 'PolicyCheckingT', 'priority': 120, 'run_ms': 0.07}
+{'tid': 32012, 'thread_name': 'binder:2271_9', 'priority': 120, 'run_ms': 0.588}
+{'tid': 32012, 'thread_name': 'binder:2271_9', 'priority': 110, 'run_ms': 0.24}
+
+## camera_provider
+{'tid': 22351, 'thread_name': 'Uni:JobCore-0', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 198, 'running_ms': 603.54, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 603.54, 'runnable_ms': 34.593, 'unintr_ms': 0.0, 'sleep_ms': 2678.958}
+{'tid': 22352, 'thread_name': 'Uni:JobCore-0', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 247, 'running_ms': 603.468, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 603.468, 'runnable_ms': 35.472, 'unintr_ms': 0.0, 'sleep_ms': 2678.126}
+{'tid': 3511, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2400, 'running_ms': 575.751, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 575.751, 'runnable_ms': 452.217, 'unintr_ms': 75.001, 'sleep_ms': 6710.186}
+{'tid': 3516, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2212, 'running_ms': 545.875, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 545.875, 'runnable_ms': 431.075, 'unintr_ms': 1.773, 'sleep_ms': 6777.196}
+{'tid': 3512, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2298, 'running_ms': 535.417, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 535.417, 'runnable_ms': 453.538, 'unintr_ms': 2.118, 'sleep_ms': 6766.047}
+{'tid': 3513, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2360, 'running_ms': 516.314, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 516.314, 'runnable_ms': 440.661, 'unintr_ms': 35.462, 'sleep_ms': 6821.257}
+{'tid': 3515, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2275, 'running_ms': 516.168, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 516.168, 'runnable_ms': 452.169, 'unintr_ms': 46.191, 'sleep_ms': 6799.085}
+{'tid': 3510, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2193, 'running_ms': 515.019, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 515.019, 'runnable_ms': 454.113, 'unintr_ms': 3.988, 'sleep_ms': 6840.432}
+{'tid': 3517, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2226, 'running_ms': 507.002, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 507.002, 'runnable_ms': 429.729, 'unintr_ms': 8.194, 'sleep_ms': 6812.219}
+{'tid': 3514, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2181, 'running_ms': 479.132, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 479.132, 'runnable_ms': 436.314, 'unintr_ms': 20.001, 'sleep_ms': 6883.724}
+{'tid': 22287, 'thread_name': 'Uni:JobCore-0', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 484, 'running_ms': 228.672, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 228.672, 'runnable_ms': 91.182, 'unintr_ms': 0.078, 'sleep_ms': 6899.526}
+{'tid': 1896, 'thread_name': 'binder:1865_1', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 881, 'running_ms': 213.277, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 2, 'state_running_ms': 213.277, 'runnable_ms': 134.43, 'unintr_ms': 32.654, 'sleep_ms': 7393.02}
+{'tid': 22186, 'thread_name': 'binder:1865_1', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 250, 'running_ms': 201.937, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 201.937, 'runnable_ms': 17.24, 'unintr_ms': 0.209, 'sleep_ms': 7174.779}
+{'tid': 22446, 'thread_name': 'Uni:JobCore-0', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 37, 'running_ms': 106.981, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 106.981, 'runnable_ms': 5.305, 'unintr_ms': 0.0, 'sleep_ms': 0.311}
+{'tid': 2286, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 2042, 'running_ms': 106.263, 'min_prio': 98, 'max_prio': 98, 'distinct_prio': 1, 'state_running_ms': 106.263, 'runnable_ms': 40.371, 'unintr_ms': 1.755, 'sleep_ms': 7546.622}
+{'tid': 22435, 'thread_name': 'Uni:JobCore-0', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 37, 'running_ms': 106.211, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 106.211, 'runnable_ms': 1.692, 'unintr_ms': 0.0, 'sleep_ms': 0.0}
+{'tid': 22430, 'thread_name': 'Uni:JobCore-0', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 41, 'running_ms': 100.119, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 100.119, 'runnable_ms': 7.374, 'unintr_ms': 0.0, 'sleep_ms': 0.284}
+{'tid': 1897, 'thread_name': 'binder:1865_3', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 743, 'running_ms': 89.547, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 89.547, 'runnable_ms': 138.84, 'unintr_ms': 1.55, 'sleep_ms': 7580.026}
+{'tid': 3631, 'thread_name': 'binder:1865_4', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 759, 'running_ms': 89.418, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 2, 'state_running_ms': 89.418, 'runnable_ms': 130.837, 'unintr_ms': 0.154, 'sleep_ms': 7237.007}
+{'tid': 22302, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 453, 'running_ms': 87.461, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 87.461, 'runnable_ms': 103.391, 'unintr_ms': 0.838, 'sleep_ms': 6968.943}
+prio_hist_top:
+{'tid': 1811, 'thread_name': 'android.hardwar', 'priority': 120, 'run_ms': 0.052}
+{'tid': 1865, 'thread_name': 'binder:1865_2', 'priority': 98, 'run_ms': 37.829}
+{'tid': 1865, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 24.413}
+{'tid': 1896, 'thread_name': 'binder:1865_1', 'priority': 98, 'run_ms': 180.499}
+{'tid': 1896, 'thread_name': 'binder:1865_1', 'priority': 120, 'run_ms': 32.778}
+{'tid': 1897, 'thread_name': 'binder:1865_3', 'priority': 98, 'run_ms': 57.34}
+{'tid': 1897, 'thread_name': 'binder:1865_3', 'priority': 120, 'run_ms': 32.102}
+{'tid': 1897, 'thread_name': 'binder:1865_3', 'priority': 112, 'run_ms': 0.105}
+{'tid': 2009, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 42.091}
+{'tid': 2286, 'thread_name': 'binder:1865_2', 'priority': 98, 'run_ms': 106.263}
+{'tid': 2753, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 2.516}
+{'tid': 3508, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 15.044}
+{'tid': 3510, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 515.019}
+{'tid': 3511, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 575.751}
+{'tid': 3512, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 535.417}
+{'tid': 3513, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 516.314}
+{'tid': 3514, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 479.132}
+{'tid': 3515, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 516.168}
+{'tid': 3516, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 545.875}
+{'tid': 3517, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 507.002}
+{'tid': 3518, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 1.709}
+{'tid': 3519, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 0.005}
+{'tid': 3520, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 3.059}
+{'tid': 3522, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 1.921}
+{'tid': 3523, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 1.347}
+{'tid': 3524, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 2.213}
+{'tid': 3525, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 1.55}
+{'tid': 3526, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 0.376}
+{'tid': 3537, 'thread_name': 'DC_Generic', 'priority': 120, 'run_ms': 15.571}
+{'tid': 3538, 'thread_name': 'DC_Mux', 'priority': 120, 'run_ms': 26.235}
+{'tid': 3539, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 0.424}
+{'tid': 3631, 'thread_name': 'binder:1865_4', 'priority': 98, 'run_ms': 58.35}
+{'tid': 3631, 'thread_name': 'binder:1865_4', 'priority': 120, 'run_ms': 31.068}
+{'tid': 3633, 'thread_name': 'binder:1865_5', 'priority': 98, 'run_ms': 30.144}
+{'tid': 3633, 'thread_name': 'binder:1865_5', 'priority': 120, 'run_ms': 26.939}
+{'tid': 3635, 'thread_name': 'binder:1865_6', 'priority': 98, 'run_ms': 22.56}
+{'tid': 3635, 'thread_name': 'binder:1865_6', 'priority': 120, 'run_ms': 20.734}
+{'tid': 3651, 'thread_name': 'binder:1865_4', 'priority': 120, 'run_ms': 0.273}
+{'tid': 19746, 'thread_name': 'binder:1865_7', 'priority': 98, 'run_ms': 44.061}
+{'tid': 19746, 'thread_name': 'binder:1865_7', 'priority': 120, 'run_ms': 20.807}
+
+## camera_binders
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 1334, 'running_ms': 171.556, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 171.556, 'runnable_ms': 103.409, 'unintr_ms': 0.0, 'sleep_ms': 7539.619}
+{'tid': 12266, 'thread_name': 'binder:2271_5', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 549, 'running_ms': 82.046, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 82.046, 'runnable_ms': 40.95, 'unintr_ms': 0.103, 'sleep_ms': 6464.814}
+{'tid': 2018, 'thread_name': 'binder:1953_2', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 1036, 'running_ms': 64.858, 'min_prio': 97, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 64.858, 'runnable_ms': 43.33, 'unintr_ms': 1.839, 'sleep_ms': 7671.265}
+{'tid': 2017, 'thread_name': 'binder:1953_1', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 969, 'running_ms': 59.188, 'min_prio': 97, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 59.188, 'runnable_ms': 36.415, 'unintr_ms': 1.899, 'sleep_ms': 7855.934}
+{'tid': 21685, 'thread_name': 'binder:21675_2', 'proc_name': 'com.sec.android.app.camera', 'pid': 21675, 'sched_slices': 455, 'running_ms': 58.893, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 58.893, 'runnable_ms': 31.091, 'unintr_ms': 0.0, 'sleep_ms': 7824.438}
+{'tid': 21684, 'thread_name': 'binder:21675_1', 'proc_name': 'com.sec.android.app.camera', 'pid': 21675, 'sched_slices': 499, 'running_ms': 52.164, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 52.164, 'runnable_ms': 34.684, 'unintr_ms': 0.0, 'sleep_ms': 7794.87}
+{'tid': 4614, 'thread_name': 'binder:2714_12', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 409, 'running_ms': 49.756, 'min_prio': 104, 'max_prio': 120, 'distinct_prio': 6, 'state_running_ms': 49.756, 'runnable_ms': 45.907, 'unintr_ms': 0.0, 'sleep_ms': 6679.087}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 242, 'running_ms': 43.345, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 5, 'state_running_ms': 43.345, 'runnable_ms': 48.144, 'unintr_ms': 0.0, 'sleep_ms': 4869.608}
+{'tid': 22269, 'thread_name': 'binder:21675_5', 'proc_name': 'com.sec.android.app.camera', 'pid': 21675, 'sched_slices': 367, 'running_ms': 41.055, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 41.055, 'runnable_ms': 18.83, 'unintr_ms': 0.022, 'sleep_ms': 6818.112}
+{'tid': 21780, 'thread_name': 'binder:21675_4', 'proc_name': 'com.sec.android.app.camera', 'pid': 21675, 'sched_slices': 274, 'running_ms': 33.28, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 33.28, 'runnable_ms': 13.575, 'unintr_ms': 0.0, 'sleep_ms': 7686.937}
+{'tid': 3671, 'thread_name': 'binder:2714_5', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 291, 'running_ms': 23.293, 'min_prio': 104, 'max_prio': 120, 'distinct_prio': 5, 'state_running_ms': 23.293, 'runnable_ms': 39.908, 'unintr_ms': 0.405, 'sleep_ms': 1993.187}
+{'tid': 4442, 'thread_name': 'binder:2714_D', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 98, 'running_ms': 19.166, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 19.166, 'runnable_ms': 19.04, 'unintr_ms': 0.0, 'sleep_ms': 1273.074}
+{'tid': 4090, 'thread_name': 'binder:2714_8', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 292, 'running_ms': 18.223, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 18.223, 'runnable_ms': 24.182, 'unintr_ms': 0.257, 'sleep_ms': 1966.91}
+{'tid': 2843, 'thread_name': 'binder:1953_3', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 430, 'running_ms': 17.219, 'min_prio': 97, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 17.219, 'runnable_ms': 13.769, 'unintr_ms': 0.0, 'sleep_ms': 3512.374}
+{'tid': 5948, 'thread_name': 'binder:2714_17', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 143, 'running_ms': 15.014, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 5, 'state_running_ms': 15.014, 'runnable_ms': 24.262, 'unintr_ms': 0.0, 'sleep_ms': 6636.89}
+{'tid': 2844, 'thread_name': 'binder:1953_4', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 292, 'running_ms': 11.705, 'min_prio': 97, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 11.705, 'runnable_ms': 16.138, 'unintr_ms': 0.0, 'sleep_ms': 2833.094}
+{'tid': 2817, 'thread_name': 'binder:2714_1', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 188, 'running_ms': 11.514, 'min_prio': 104, 'max_prio': 120, 'distinct_prio': 6, 'state_running_ms': 11.514, 'runnable_ms': 32.578, 'unintr_ms': 0.0, 'sleep_ms': 771.683}
+{'tid': 4505, 'thread_name': 'binder:2714_E', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 85, 'running_ms': 11.109, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 11.109, 'runnable_ms': 19.587, 'unintr_ms': 0.0, 'sleep_ms': 156.224}
+{'tid': 4227, 'thread_name': 'binder:2714_A', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 99, 'running_ms': 10.902, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 10.902, 'runnable_ms': 23.657, 'unintr_ms': 0.0, 'sleep_ms': 290.768}
+{'tid': 5954, 'thread_name': 'binder:2714_19', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 79, 'running_ms': 10.802, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 10.802, 'runnable_ms': 10.288, 'unintr_ms': 0.0, 'sleep_ms': 76.933}
+prio_hist_top:
+{'tid': 2017, 'thread_name': 'binder:1953_1', 'priority': 98, 'run_ms': 53.01}
+{'tid': 2017, 'thread_name': 'binder:1953_1', 'priority': 120, 'run_ms': 5.552}
+{'tid': 2017, 'thread_name': 'binder:1953_1', 'priority': 97, 'run_ms': 0.626}
+{'tid': 2018, 'thread_name': 'binder:1953_2', 'priority': 98, 'run_ms': 58.353}
+{'tid': 2018, 'thread_name': 'binder:1953_2', 'priority': 120, 'run_ms': 5.982}
+{'tid': 2018, 'thread_name': 'binder:1953_2', 'priority': 97, 'run_ms': 0.523}
+{'tid': 2335, 'thread_name': 'binder:2271_1', 'priority': 120, 'run_ms': 0.106}
+{'tid': 2336, 'thread_name': 'binder:2271_2', 'priority': 120, 'run_ms': 0.009}
+{'tid': 2817, 'thread_name': 'binder:2714_1', 'priority': 120, 'run_ms': 8.801}
+{'tid': 2817, 'thread_name': 'binder:2714_1', 'priority': 110, 'run_ms': 1.75}
+{'tid': 2817, 'thread_name': 'binder:2714_1', 'priority': 116, 'run_ms': 0.471}
+{'tid': 2817, 'thread_name': 'binder:2714_1', 'priority': 118, 'run_ms': 0.352}
+{'tid': 2817, 'thread_name': 'binder:2714_1', 'priority': 104, 'run_ms': 0.104}
+{'tid': 2817, 'thread_name': 'binder:2714_1', 'priority': 112, 'run_ms': 0.035}
+{'tid': 2819, 'thread_name': 'binder:2714_2', 'priority': 120, 'run_ms': 1.458}
+{'tid': 2819, 'thread_name': 'binder:2714_2', 'priority': 110, 'run_ms': 0.523}
+{'tid': 2819, 'thread_name': 'binder:2714_2', 'priority': 116, 'run_ms': 0.218}
+{'tid': 2843, 'thread_name': 'binder:1953_3', 'priority': 98, 'run_ms': 14.85}
+{'tid': 2843, 'thread_name': 'binder:1953_3', 'priority': 120, 'run_ms': 1.212}
+{'tid': 2843, 'thread_name': 'binder:1953_3', 'priority': 97, 'run_ms': 1.157}
+{'tid': 2844, 'thread_name': 'binder:1953_4', 'priority': 98, 'run_ms': 9.706}
+{'tid': 2844, 'thread_name': 'binder:1953_4', 'priority': 120, 'run_ms': 1.254}
+{'tid': 2844, 'thread_name': 'binder:1953_4', 'priority': 97, 'run_ms': 0.745}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'priority': 120, 'run_ms': 4.552}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'priority': 110, 'run_ms': 3.215}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'priority': 116, 'run_ms': 0.201}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'priority': 118, 'run_ms': 0.106}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'priority': 120, 'run_ms': 31.488}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'priority': 118, 'run_ms': 5.649}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'priority': 116, 'run_ms': 5.042}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'priority': 112, 'run_ms': 0.778}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'priority': 110, 'run_ms': 0.388}
+{'tid': 3671, 'thread_name': 'binder:2714_5', 'priority': 120, 'run_ms': 12.578}
+{'tid': 3671, 'thread_name': 'binder:2714_5', 'priority': 110, 'run_ms': 7.692}
+{'tid': 3671, 'thread_name': 'binder:2714_5', 'priority': 118, 'run_ms': 2.089}
+{'tid': 3671, 'thread_name': 'binder:2714_5', 'priority': 116, 'run_ms': 0.674}
+{'tid': 3671, 'thread_name': 'binder:2714_5', 'priority': 104, 'run_ms': 0.261}
+{'tid': 3782, 'thread_name': 'binder:1953_5', 'priority': 98, 'run_ms': 4.756}
+{'tid': 3782, 'thread_name': 'binder:1953_5', 'priority': 120, 'run_ms': 0.513}
+{'tid': 3860, 'thread_name': 'binder:2714_7', 'priority': 110, 'run_ms': 2.653}
+
+## relevant counters
+{'id': 3378, 'name': 'VotesStatsReporter.0:PRIORITY_APP_REQUEST_BASE_MODE_REFRESH_RATE'}
+{'id': 3631, 'name': 'VotesStatsReporter.0:PRIORITY_APP_REQUEST_RENDER_FRAME_RATE_RANGE'}
+{'id': 3379, 'name': 'VotesStatsReporter.0:PRIORITY_APP_REQUEST_SIZE'}
+
+================================================================================
+2026-04-06 launch /home/user/.openclaw/workspace/perfetto_traces/cuj-11-camera-20260406T055747Z.perfetto-trace
+
+## camera_main
+{'tid': 18226, 'thread_name': 'roid.app.camera', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 318, 'running_ms': 44.827, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 2, 'state_running_ms': 44.827, 'runnable_ms': 5.577, 'unintr_ms': 15.278, 'sleep_ms': 3244.593}
+prio_hist_top:
+{'tid': 18226, 'thread_name': 'roid.app.camera', 'priority': 120, 'run_ms': 25.146}
+{'tid': 18226, 'thread_name': 'roid.app.camera', 'priority': 110, 'run_ms': 19.681}
+
+## camera_render
+{'tid': 18254, 'thread_name': 'RenderThread', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 98, 'running_ms': 22.622, 'min_prio': 98, 'max_prio': 116, 'distinct_prio': 3, 'state_running_ms': 22.622, 'runnable_ms': 9.069, 'unintr_ms': 6.501, 'sleep_ms': 2289.747}
+prio_hist_top:
+{'tid': 18254, 'thread_name': 'RenderThread', 'priority': 110, 'run_ms': 11.534}
+{'tid': 18254, 'thread_name': 'RenderThread', 'priority': 116, 'run_ms': 9.771}
+{'tid': 18254, 'thread_name': 'RenderThread', 'priority': 98, 'run_ms': 1.317}
+
+## surface_main
+{'tid': 1953, 'thread_name': 'surfaceflinger', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 55, 'running_ms': 19.812, 'min_prio': 97, 'max_prio': 97, 'distinct_prio': 1, 'state_running_ms': 19.812, 'runnable_ms': 0.69, 'unintr_ms': 0.0, 'sleep_ms': 590.846}
+prio_hist_top:
+{'tid': 1953, 'thread_name': 'surfaceflinger', 'priority': 97, 'run_ms': 19.812}
+
+## surface_renderengine
+{'tid': 2043, 'thread_name': 'RenderEngine', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 4, 'running_ms': 0.587, 'min_prio': 97, 'max_prio': 97, 'distinct_prio': 1, 'state_running_ms': 0.587, 'runnable_ms': 0.062, 'unintr_ms': 0.0, 'sleep_ms': 288.565}
+prio_hist_top:
+{'tid': 2043, 'thread_name': 'RenderEngine', 'priority': 97, 'run_ms': 0.587}
+
+## system_launch
+{'tid': 2975, 'thread_name': 'android.anim', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 78, 'running_ms': 8.168, 'min_prio': 116, 'max_prio': 116, 'distinct_prio': 1, 'state_running_ms': 8.168, 'runnable_ms': 23.904, 'unintr_ms': 0.0, 'sleep_ms': 329.401}
+{'tid': 2995, 'thread_name': 'ActivityManager', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 61, 'running_ms': 5.537, 'min_prio': 118, 'max_prio': 118, 'distinct_prio': 1, 'state_running_ms': 5.537, 'runnable_ms': 4.034, 'unintr_ms': 0.0, 'sleep_ms': 3623.638}
+{'tid': 2996, 'thread_name': 'ActivityManager', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 4, 'running_ms': 0.614, 'min_prio': 118, 'max_prio': 118, 'distinct_prio': 1, 'state_running_ms': 0.614, 'runnable_ms': 0.627, 'unintr_ms': 0.0, 'sleep_ms': 6.261}
+{'tid': 3381, 'thread_name': 'CameraService_w', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 29, 'running_ms': 0.6, 'min_prio': 116, 'max_prio': 116, 'distinct_prio': 1, 'state_running_ms': 0.6, 'runnable_ms': 1.556, 'unintr_ms': 0.0, 'sleep_ms': 298.925}
+{'tid': 2997, 'thread_name': 'ActivityManager', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 5, 'running_ms': 0.387, 'min_prio': 130, 'max_prio': 130, 'distinct_prio': 1, 'state_running_ms': 0.387, 'runnable_ms': 0.779, 'unintr_ms': 0.0, 'sleep_ms': 9.592}
+{'tid': 3000, 'thread_name': 'ActivityManager', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 3, 'running_ms': 0.17, 'min_prio': 130, 'max_prio': 130, 'distinct_prio': 1, 'state_running_ms': 0.17, 'runnable_ms': 0.698, 'unintr_ms': 0.0, 'sleep_ms': 10.416}
+prio_hist_top:
+{'tid': 2975, 'thread_name': 'android.anim', 'priority': 116, 'run_ms': 8.168}
+{'tid': 2995, 'thread_name': 'ActivityManager', 'priority': 118, 'run_ms': 5.537}
+{'tid': 2996, 'thread_name': 'ActivityManager', 'priority': 118, 'run_ms': 0.614}
+{'tid': 2997, 'thread_name': 'ActivityManager', 'priority': 130, 'run_ms': 0.387}
+{'tid': 3000, 'thread_name': 'ActivityManager', 'priority': 130, 'run_ms': 0.17}
+{'tid': 3381, 'thread_name': 'CameraService_w', 'priority': 116, 'run_ms': 0.6}
+
+## system_renderthread
+prio_hist_top:
+
+## cameraserver
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 73, 'running_ms': 7.87, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 7.87, 'runnable_ms': 5.582, 'unintr_ms': 0.728, 'sleep_ms': 290.077}
+{'tid': 2271, 'thread_name': 'cameraserver', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 14, 'running_ms': 0.803, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.803, 'runnable_ms': 1.095, 'unintr_ms': 0.312, 'sleep_ms': 81.052}
+{'tid': 2335, 'thread_name': 'binder:2271_1', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 8, 'running_ms': 0.653, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.653, 'runnable_ms': 0.416, 'unintr_ms': 0.0, 'sleep_ms': 260.281}
+{'tid': 2336, 'thread_name': 'binder:2271_2', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 8, 'running_ms': 0.264, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.264, 'runnable_ms': 0.205, 'unintr_ms': 0.0, 'sleep_ms': 177.348}
+{'tid': 19274, 'thread_name': 'CameraServiceWa', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 5, 'running_ms': 0.174, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.174, 'runnable_ms': 0.053, 'unintr_ms': 0.0, 'sleep_ms': 310.198}
+{'tid': 19273, 'thread_name': 'C3Dev-20-ReqQue', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 3, 'running_ms': 0.128, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.128, 'runnable_ms': 0.044, 'unintr_ms': 0.0, 'sleep_ms': 10.47}
+{'tid': 19275, 'thread_name': 'CDU-20-FramePro', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 2, 'running_ms': 0.099, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.099, 'runnable_ms': 0.026, 'unintr_ms': 0.0, 'sleep_ms': 10.0}
+{'tid': 19272, 'thread_name': 'C3Dev-20-Status', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 2, 'running_ms': 0.082, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 0.082, 'runnable_ms': 0.029, 'unintr_ms': 0.0, 'sleep_ms': 10.578}
+prio_hist_top:
+{'tid': 2271, 'thread_name': 'cameraserver', 'priority': 120, 'run_ms': 0.803}
+{'tid': 2335, 'thread_name': 'binder:2271_1', 'priority': 120, 'run_ms': 0.653}
+{'tid': 2336, 'thread_name': 'binder:2271_2', 'priority': 120, 'run_ms': 0.264}
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'priority': 98, 'run_ms': 3.484}
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'priority': 110, 'run_ms': 3.07}
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'priority': 120, 'run_ms': 1.316}
+{'tid': 19272, 'thread_name': 'C3Dev-20-Status', 'priority': 120, 'run_ms': 0.082}
+{'tid': 19273, 'thread_name': 'C3Dev-20-ReqQue', 'priority': 120, 'run_ms': 0.128}
+{'tid': 19274, 'thread_name': 'CameraServiceWa', 'priority': 120, 'run_ms': 0.174}
+{'tid': 19275, 'thread_name': 'CDU-20-FramePro', 'priority': 120, 'run_ms': 0.099}
+
+## camera_provider
+{'tid': 3516, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 162, 'running_ms': 30.585, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 30.585, 'runnable_ms': 17.257, 'unintr_ms': 0.0, 'sleep_ms': 110.234}
+{'tid': 19260, 'thread_name': 'binder:1865_6', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 636, 'running_ms': 26.732, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 26.732, 'runnable_ms': 23.872, 'unintr_ms': 45.592, 'sleep_ms': 0.0}
+{'tid': 3526, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 1, 'running_ms': 19.377, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 19.377, 'runnable_ms': 0.01, 'unintr_ms': 0.0, 'sleep_ms': -0.0}
+{'tid': 19279, 'thread_name': 'binder:1865_3', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 97, 'running_ms': 17.923, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 17.923, 'runnable_ms': 2.605, 'unintr_ms': 8.154, 'sleep_ms': 174.805}
+{'tid': 3511, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 125, 'running_ms': 12.483, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 12.483, 'runnable_ms': 4.392, 'unintr_ms': 18.83, 'sleep_ms': 123.778}
+{'tid': 3525, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 222, 'running_ms': 10.311, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 10.311, 'runnable_ms': 2.156, 'unintr_ms': 0.032, 'sleep_ms': 5.044}
+{'tid': 3517, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 98, 'running_ms': 8.591, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 8.591, 'runnable_ms': 3.61, 'unintr_ms': 42.59, 'sleep_ms': 120.567}
+{'tid': 3518, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 280, 'running_ms': 8.517, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 8.517, 'runnable_ms': 3.12, 'unintr_ms': 0.0, 'sleep_ms': 5.814}
+{'tid': 3524, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 284, 'running_ms': 8.24, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 8.24, 'runnable_ms': 2.733, 'unintr_ms': 0.055, 'sleep_ms': 6.559}
+{'tid': 3520, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 301, 'running_ms': 8.216, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 8.216, 'runnable_ms': 2.532, 'unintr_ms': 0.0, 'sleep_ms': 6.691}
+{'tid': 3521, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 136, 'running_ms': 6.388, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 6.388, 'runnable_ms': 2.025, 'unintr_ms': 0.0, 'sleep_ms': 9.188}
+{'tid': 3635, 'thread_name': 'binder:1865_6', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 38, 'running_ms': 5.695, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 2, 'state_running_ms': 5.695, 'runnable_ms': 2.54, 'unintr_ms': 0.0, 'sleep_ms': 213.146}
+{'tid': 19291, 'thread_name': 'binder:1865_3', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 10, 'running_ms': 3.655, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.655, 'runnable_ms': 0.264, 'unintr_ms': 0.0, 'sleep_ms': 3.993}
+{'tid': 19271, 'thread_name': 'binder:1865_6', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 11, 'running_ms': 3.096, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.096, 'runnable_ms': 0.246, 'unintr_ms': 0.187, 'sleep_ms': 71.39}
+{'tid': 3513, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 23, 'running_ms': 3.027, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.027, 'runnable_ms': 1.195, 'unintr_ms': 0.0, 'sleep_ms': 173.037}
+{'tid': 3515, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 28, 'running_ms': 2.95, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 2.95, 'runnable_ms': 0.797, 'unintr_ms': 4.715, 'sleep_ms': 104.902}
+{'tid': 3510, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 15, 'running_ms': 2.852, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 2.852, 'runnable_ms': 0.8, 'unintr_ms': 0.0, 'sleep_ms': 110.63}
+{'tid': 3514, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 18, 'running_ms': 2.804, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 2.804, 'runnable_ms': 0.497, 'unintr_ms': 0.0, 'sleep_ms': 157.317}
+{'tid': 3523, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 53, 'running_ms': 2.509, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 2.509, 'runnable_ms': 1.739, 'unintr_ms': 13.336, 'sleep_ms': 0.051}
+{'tid': 3519, 'thread_name': 'binder:1865_2', 'proc_name': '/vendor/bin/hw/vendor.samsung.hardware.camera.provider-service_64', 'pid': 1865, 'sched_slices': 43, 'running_ms': 2.454, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 2.454, 'runnable_ms': 1.12, 'unintr_ms': 5.723, 'sleep_ms': 10.135}
+prio_hist_top:
+{'tid': 1811, 'thread_name': 'android.hardwar', 'priority': 120, 'run_ms': 0.18}
+{'tid': 1865, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 0.019}
+{'tid': 1897, 'thread_name': 'binder:1865_3', 'priority': 120, 'run_ms': 0.15}
+{'tid': 1897, 'thread_name': 'binder:1865_3', 'priority': 110, 'run_ms': 0.02}
+{'tid': 1897, 'thread_name': 'binder:1865_3', 'priority': 98, 'run_ms': 0.017}
+{'tid': 2009, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 1.045}
+{'tid': 2286, 'thread_name': 'binder:1865_2', 'priority': 98, 'run_ms': 0.262}
+{'tid': 2753, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 0.018}
+{'tid': 3508, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 2.171}
+{'tid': 3510, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 2.852}
+{'tid': 3511, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 12.483}
+{'tid': 3512, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 0.172}
+{'tid': 3513, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 3.027}
+{'tid': 3514, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 2.804}
+{'tid': 3515, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 2.95}
+{'tid': 3516, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 30.585}
+{'tid': 3517, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 8.591}
+{'tid': 3518, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 8.517}
+{'tid': 3519, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 2.454}
+{'tid': 3520, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 8.216}
+{'tid': 3521, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 6.388}
+{'tid': 3523, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 2.509}
+{'tid': 3524, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 8.24}
+{'tid': 3525, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 10.311}
+{'tid': 3526, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 19.377}
+{'tid': 3538, 'thread_name': 'DC_Mux', 'priority': 120, 'run_ms': 0.182}
+{'tid': 3539, 'thread_name': 'binder:1865_2', 'priority': 120, 'run_ms': 0.195}
+{'tid': 3631, 'thread_name': 'binder:1865_4', 'priority': 98, 'run_ms': 0.03}
+{'tid': 3631, 'thread_name': 'binder:1865_4', 'priority': 120, 'run_ms': 0.004}
+{'tid': 3633, 'thread_name': 'binder:1865_5', 'priority': 120, 'run_ms': 0.227}
+{'tid': 3633, 'thread_name': 'binder:1865_5', 'priority': 110, 'run_ms': 0.129}
+{'tid': 3633, 'thread_name': 'binder:1865_5', 'priority': 98, 'run_ms': 0.014}
+{'tid': 3635, 'thread_name': 'binder:1865_6', 'priority': 120, 'run_ms': 3.055}
+{'tid': 3635, 'thread_name': 'binder:1865_6', 'priority': 110, 'run_ms': 2.639}
+{'tid': 3651, 'thread_name': 'binder:1865_4', 'priority': 120, 'run_ms': 1.192}
+{'tid': 19260, 'thread_name': 'binder:1865_6', 'priority': 120, 'run_ms': 26.732}
+{'tid': 19262, 'thread_name': 'binder:1865_6', 'priority': 120, 'run_ms': 0.232}
+{'tid': 19271, 'thread_name': 'binder:1865_6', 'priority': 120, 'run_ms': 3.096}
+{'tid': 19276, 'thread_name': 'binder:1865_6', 'priority': 120, 'run_ms': 0.974}
+{'tid': 19278, 'thread_name': 'binder:1865_6', 'priority': 120, 'run_ms': 0.076}
+
+## camera_binders
+{'tid': 4442, 'thread_name': 'binder:2714_D', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 220, 'running_ms': 41.712, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 41.712, 'runnable_ms': 18.675, 'unintr_ms': 0.0, 'sleep_ms': 6108.105}
+{'tid': 2819, 'thread_name': 'binder:2714_2', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 209, 'running_ms': 22.641, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 22.641, 'runnable_ms': 17.979, 'unintr_ms': 0.0, 'sleep_ms': 2298.117}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 74, 'running_ms': 12.211, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 12.211, 'runnable_ms': 5.223, 'unintr_ms': 0.0, 'sleep_ms': 3709.285}
+{'tid': 5936, 'thread_name': 'binder:2714_15', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 100, 'running_ms': 8.854, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 8.854, 'runnable_ms': 14.14, 'unintr_ms': 0.108, 'sleep_ms': 2318.836}
+{'tid': 9903, 'thread_name': 'binder:2271_3', 'proc_name': '/system/bin/cameraserver', 'pid': 2271, 'sched_slices': 73, 'running_ms': 7.87, 'min_prio': 98, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 7.87, 'runnable_ms': 5.582, 'unintr_ms': 0.728, 'sleep_ms': 290.077}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 66, 'running_ms': 7.847, 'min_prio': 116, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 7.847, 'runnable_ms': 2.028, 'unintr_ms': 0.0, 'sleep_ms': 238.158}
+{'tid': 6364, 'thread_name': 'binder:2714_1E', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 82, 'running_ms': 6.951, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 6.951, 'runnable_ms': 16.845, 'unintr_ms': 0.0, 'sleep_ms': 2632.323}
+{'tid': 3782, 'thread_name': 'binder:1953_5', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 124, 'running_ms': 6.549, 'min_prio': 97, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 6.549, 'runnable_ms': 5.881, 'unintr_ms': 0.0, 'sleep_ms': 3787.425}
+{'tid': 5955, 'thread_name': 'binder:2714_1A', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 92, 'running_ms': 6.218, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 6.218, 'runnable_ms': 16.428, 'unintr_ms': 0.0, 'sleep_ms': 211.044}
+{'tid': 4243, 'thread_name': 'binder:2714_B', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 95, 'running_ms': 5.653, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 5.653, 'runnable_ms': 8.819, 'unintr_ms': 0.0, 'sleep_ms': 63.165}
+{'tid': 18234, 'thread_name': 'binder:18226_1', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 159, 'running_ms': 5.577, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 5.577, 'runnable_ms': 14.841, 'unintr_ms': 0.302, 'sleep_ms': 327.169}
+{'tid': 6104, 'thread_name': 'binder:2714_1D', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 61, 'running_ms': 5.057, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 5.057, 'runnable_ms': 5.679, 'unintr_ms': 0.0, 'sleep_ms': 2281.982}
+{'tid': 24357, 'thread_name': 'binder:18226_D', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 119, 'running_ms': 3.897, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.897, 'runnable_ms': 12.097, 'unintr_ms': 0.0, 'sleep_ms': 15.079}
+{'tid': 19224, 'thread_name': 'binder:18226_10', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 158, 'running_ms': 3.701, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.701, 'runnable_ms': 13.544, 'unintr_ms': 0.0, 'sleep_ms': 39.425}
+{'tid': 21112, 'thread_name': 'binder:18226_B', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 105, 'running_ms': 3.597, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.597, 'runnable_ms': 13.114, 'unintr_ms': 0.0, 'sleep_ms': 14.398}
+{'tid': 2017, 'thread_name': 'binder:1953_1', 'proc_name': '/system/bin/surfaceflinger', 'pid': 1953, 'sched_slices': 41, 'running_ms': 3.243, 'min_prio': 97, 'max_prio': 120, 'distinct_prio': 3, 'state_running_ms': 3.243, 'runnable_ms': 1.041, 'unintr_ms': 0.0, 'sleep_ms': 325.355}
+{'tid': 19223, 'thread_name': 'binder:18226_F', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 112, 'running_ms': 3.179, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.179, 'runnable_ms': 7.286, 'unintr_ms': 0.0, 'sleep_ms': 20.251}
+{'tid': 18286, 'thread_name': 'binder:18226_4', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 80, 'running_ms': 3.108, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.108, 'runnable_ms': 10.754, 'unintr_ms': 0.0, 'sleep_ms': 17.406}
+{'tid': 19222, 'thread_name': 'binder:18226_E', 'proc_name': 'com.sec.android.app.camera', 'pid': 18226, 'sched_slices': 71, 'running_ms': 3.026, 'min_prio': 120, 'max_prio': 120, 'distinct_prio': 1, 'state_running_ms': 3.026, 'runnable_ms': 6.002, 'unintr_ms': 0.0, 'sleep_ms': 10.159}
+{'tid': 5954, 'thread_name': 'binder:2714_19', 'proc_name': 'system_server', 'pid': 2714, 'sched_slices': 55, 'running_ms': 3.013, 'min_prio': 110, 'max_prio': 120, 'distinct_prio': 4, 'state_running_ms': 3.013, 'runnable_ms': 5.14, 'unintr_ms': 0.0, 'sleep_ms': 71.37}
+prio_hist_top:
+{'tid': 2017, 'thread_name': 'binder:1953_1', 'priority': 98, 'run_ms': 2.797}
+{'tid': 2017, 'thread_name': 'binder:1953_1', 'priority': 120, 'run_ms': 0.225}
+{'tid': 2017, 'thread_name': 'binder:1953_1', 'priority': 97, 'run_ms': 0.222}
+{'tid': 2018, 'thread_name': 'binder:1953_2', 'priority': 98, 'run_ms': 0.416}
+{'tid': 2018, 'thread_name': 'binder:1953_2', 'priority': 120, 'run_ms': 0.059}
+{'tid': 2335, 'thread_name': 'binder:2271_1', 'priority': 120, 'run_ms': 0.653}
+{'tid': 2336, 'thread_name': 'binder:2271_2', 'priority': 120, 'run_ms': 0.264}
+{'tid': 2819, 'thread_name': 'binder:2714_2', 'priority': 120, 'run_ms': 14.353}
+{'tid': 2819, 'thread_name': 'binder:2714_2', 'priority': 110, 'run_ms': 6.76}
+{'tid': 2819, 'thread_name': 'binder:2714_2', 'priority': 116, 'run_ms': 1.068}
+{'tid': 2819, 'thread_name': 'binder:2714_2', 'priority': 118, 'run_ms': 0.46}
+{'tid': 2843, 'thread_name': 'binder:1953_3', 'priority': 98, 'run_ms': 0.295}
+{'tid': 2843, 'thread_name': 'binder:1953_3', 'priority': 120, 'run_ms': 0.033}
+{'tid': 2844, 'thread_name': 'binder:1953_4', 'priority': 120, 'run_ms': 0.046}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'priority': 120, 'run_ms': 7.22}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'priority': 116, 'run_ms': 3.502}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'priority': 110, 'run_ms': 1.388}
+{'tid': 3220, 'thread_name': 'binder:2714_3', 'priority': 118, 'run_ms': 0.1}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'priority': 116, 'run_ms': 4.5}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'priority': 120, 'run_ms': 2.99}
+{'tid': 3554, 'thread_name': 'binder:2714_4', 'priority': 118, 'run_ms': 0.357}
+{'tid': 3782, 'thread_name': 'binder:1953_5', 'priority': 98, 'run_ms': 5.356}
+{'tid': 3782, 'thread_name': 'binder:1953_5', 'priority': 97, 'run_ms': 0.621}
+{'tid': 3782, 'thread_name': 'binder:1953_5', 'priority': 120, 'run_ms': 0.572}
+{'tid': 4227, 'thread_name': 'binder:2714_A', 'priority': 120, 'run_ms': 0.781}
+{'tid': 4227, 'thread_name': 'binder:2714_A', 'priority': 110, 'run_ms': 0.254}
+{'tid': 4227, 'thread_name': 'binder:2714_A', 'priority': 116, 'run_ms': 0.184}
+{'tid': 4227, 'thread_name': 'binder:2714_A', 'priority': 118, 'run_ms': 0.127}
+{'tid': 4243, 'thread_name': 'binder:2714_B', 'priority': 120, 'run_ms': 3.549}
+{'tid': 4243, 'thread_name': 'binder:2714_B', 'priority': 110, 'run_ms': 1.821}
+{'tid': 4243, 'thread_name': 'binder:2714_B', 'priority': 116, 'run_ms': 0.203}
+{'tid': 4243, 'thread_name': 'binder:2714_B', 'priority': 118, 'run_ms': 0.079}
+{'tid': 4442, 'thread_name': 'binder:2714_D', 'priority': 120, 'run_ms': 17.171}
+{'tid': 4442, 'thread_name': 'binder:2714_D', 'priority': 116, 'run_ms': 11.487}
+{'tid': 4442, 'thread_name': 'binder:2714_D', 'priority': 110, 'run_ms': 10.437}
+{'tid': 4442, 'thread_name': 'binder:2714_D', 'priority': 118, 'run_ms': 2.618}
+{'tid': 5899, 'thread_name': 'binder:2714_14', 'priority': 120, 'run_ms': 0.023}
+{'tid': 5936, 'thread_name': 'binder:2714_15', 'priority': 120, 'run_ms': 5.27}
+{'tid': 5936, 'thread_name': 'binder:2714_15', 'priority': 110, 'run_ms': 2.472}
+{'tid': 5936, 'thread_name': 'binder:2714_15', 'priority': 116, 'run_ms': 0.719}
+
+## relevant counters

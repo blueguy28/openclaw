@@ -1,0 +1,11 @@
+scenario_name,dropped_frame_count,frame_drop_occurred
+cuj-01-unlock-home,1,yes
+cuj-02-home,0,no
+cuj-03-app-drawer,1,yes
+cuj-04-recents,0,no
+cuj-05-notification-shade,0,no
+cuj-06-quick-settings,0,no
+cuj-07-settings-main,0,no
+cuj-08-settings-wifi,0,no
+cuj-09-settings-bluetooth,0,no
+cuj-10-settings-display,0,no

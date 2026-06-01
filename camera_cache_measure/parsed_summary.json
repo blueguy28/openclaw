@@ -1,0 +1,15 @@
+{
+  "requested_run": {
+    "raw_l1d_cache_miss": 46276870,
+    "raw_l1d_cache_hit": 0,
+    "l2d_cache": 115758744,
+    "l2d_cache_refill": 5962176,
+    "l1d_miss_rate_from_requested_raw": 1.0,
+    "l2d_refill_ratio": 0.05150518910260464
+  },
+  "fallback_run": {
+    "l1d_cache": 1069544016,
+    "l1d_cache_refill": 36326740,
+    "fallback_l1d_refill_ratio": 0.033964698466416365
+  }
+}

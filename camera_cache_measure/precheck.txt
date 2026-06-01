@@ -1,0 +1,11 @@
+=== host adb version ===
+Android Debug Bridge version 1.0.41
+Version 28.0.2-debian
+Installed as /usr/lib/android-sdk/platform-tools/adb
+
+=== adb devices -l ===
+List of devices attached
+R3CX80PS25K            device usb:1-9 product:pa2qsqw model:SM_S936U device:pa2q transport_id:1
+
+
+=== PATH simpleperf ===

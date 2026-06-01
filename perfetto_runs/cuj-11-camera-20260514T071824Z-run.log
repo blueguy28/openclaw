@@ -1,0 +1,8 @@
+serial=R3CX80PS25K
+remote_trace=/data/misc/perfetto-traces/cuj-11-camera-20260514T071824Z.perfetto-trace
+preparing device state
+perfetto_started
+camera_launch_stdout=Starting: Intent { act=android.media.action.STILL_IMAGE_CAMERA } | Status: ok | LaunchState: COLD | Activity: com.sec.android.app.camera/.Camera | TotalTime: 197 | WaitTime: 199 | Complete
+perfetto_stdout=
+perfetto_stderr=Warning: No PTY. CTRL+C won't gracefully stop the trace. If you are running perfetto via adb shell, use the -tt arg (adb shell -t perfetto ...) or consider using the helper script tools/record_android_trace from the Perfetto repository. |  | [512.531]    perfetto_cmd.cc:1048 Connected to the Perfetto traced service, TTL: 10s | [522.614]    perfetto_cmd.cc:1208 Trace written into the output file
+pull=/data/misc/perfetto-traces/cuj-11-camera-20260514T071824Z.perfetto-trace: 1 file pulled. 43.1 MB/s (37695906 bytes in 0.835s)

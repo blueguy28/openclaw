@@ -1,0 +1,26 @@
+serial=R3CX80PS25K
+base=camera-video-perfetto-20260409T074827Z
+start_utc=2026-04-09T07:48:27+00:00
+host_screenrecord_pid=76209
+host_perfetto_pid=76217
+launch_monotonic_before=1775720912.447746578
+Starting: Intent { act=android.media.action.STILL_IMAGE_CAMERA }
+Status: ok
+LaunchState: COLD
+Activity: com.sec.android.app.camera/.Camera
+TotalTime: 184
+WaitTime: 186
+Complete
+launch_monotonic_after=1775720912.705831468
+/sdcard/camera-video-perfetto-20260409T074827Z.mp4: 1 file pulled. 35.0 MB/s (1655111 bytes in 0.045s)
+/data/misc/perfetto-traces/camera-video-perfetto-20260409T074827Z.perfetto-trace: 1 file pulled. 39.9 MB/s (45493643 bytes in 1.086s)
+video_path=captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.mp4
+trace_path=captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.perfetto-trace
+perfetto_stdout=/tmp/camera-video-perfetto-20260409T074827Z.perfetto.stdout
+perfetto_stderr=/tmp/camera-video-perfetto-20260409T074827Z.perfetto.stderr
+Analyzing file:///home/user/.openclaw/workspace/captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.mp4
+Done discovering file:///home/user/.openclaw/workspace/captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.mp4
+Missing plugins
+ (gstreamer|1.0|gst-discoverer-1.0|H.264 (High Profile) decoder|decoder-video/x-h264, level=(string)5.2, profile=(string)high, colorimetry=(string)bt709)
+
+WARNING: erroneous pipeline: no element "h264parse"

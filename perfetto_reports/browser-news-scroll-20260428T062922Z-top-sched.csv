@@ -1,0 +1,16 @@
+process_name,pid,running_ms,slices
+[unknown],0,17193.466,17045
+com.android.chrome:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:18,15213,1803.8,5149
+/system/bin/surfaceflinger,1953,1612.905,6010
+com.android.chrome:privileged_process0,11284,1171.606,8438
+system_server,2714,631.148,3783
+/vendor/bin/hw/vendor.qti.hardware.display.composer-service,1820,576.869,1935
+com.android.chrome,9523,444.23,2434
+crtc_commit:203,1303,417.823,1390
+/system/bin/traced_probes,2229,279.012,122
+crtc_event:203,1304,167.511,1204
+media.hwcodec,1839,145.944,1630
+kgsl_hwsched,1256,91.768,1124
+/system/bin/traced,2235,56.661,138
+kworker/u16:2,31646,56.485,805
+com.android.systemui,4088,55.76,413

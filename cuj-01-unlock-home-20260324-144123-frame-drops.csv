@@ -1,0 +1,2 @@
+ts_ns,dur_ns,dur_ms,process_name,layer_name,present_type,on_time_finish,jank_type,jank_severity_type,jank_tag
+84437675671668,9393594,9.394,com.sec.android.app.launcher,TX - com.sec.android.app.launcher/com.sec.android.app.launcher.activities.LauncherActivity$_4827#650,Late Present,0,App Deadline Missed,Full,Self Jank

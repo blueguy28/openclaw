@@ -1,0 +1,634 @@
+{
+  "trace": "/home/user/.openclaw/workspace/captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.perfetto-trace",
+  "trace_dur_ms": 9962.874267,
+  "focus_threads": [
+    {
+      "process_name": "system_server",
+      "thread_name": "system_server",
+      "tid": 2714,
+      "utid": 4,
+      "tracked_state_ms": 9839.704,
+      "running_ms": 25.601,
+      "running_pct_of_states": 0.26,
+      "runnable_count": 265,
+      "runnable_avg_ms": 0.175,
+      "runnable_p95_ms": 0.619,
+      "runnable_max_ms": 5.204,
+      "top_cpus": [
+        {
+          "cpu": 0,
+          "run_ms": 8.760361
+        },
+        {
+          "cpu": 1,
+          "run_ms": 4.371404
+        },
+        {
+          "cpu": 2,
+          "run_ms": 3.77021
+        }
+      ],
+      "state_breakdown": [
+        {
+          "state": "S",
+          "dur_ms": 9762.372504
+        },
+        {
+          "state": "R",
+          "dur_ms": 46.44708
+        },
+        {
+          "state": "Running",
+          "dur_ms": 25.601347
+        },
+        {
+          "state": "R+",
+          "dur_ms": 5.282658
+        }
+      ]
+    },
+    {
+      "process_name": "/system/bin/surfaceflinger",
+      "thread_name": "surfaceflinger",
+      "tid": 1953,
+      "utid": 6,
+      "tracked_state_ms": 7944.218,
+      "running_ms": 686.673,
+      "running_pct_of_states": 8.64,
+      "runnable_count": 1700,
+      "runnable_avg_ms": 0.018,
+      "runnable_p95_ms": 0.037,
+      "runnable_max_ms": 0.365,
+      "top_cpus": [
+        {
+          "cpu": 2,
+          "run_ms": 138.060661
+        },
+        {
+          "cpu": 1,
+          "run_ms": 126.234839
+        },
+        {
+          "cpu": 4,
+          "run_ms": 118.692132
+        }
+      ],
+      "state_breakdown": [
+        {
+          "state": "S",
+          "dur_ms": 7226.272281
+        },
+        {
+          "state": "Running",
+          "dur_ms": 686.672565
+        },
+        {
+          "state": "R",
+          "dur_ms": 29.865774
+        },
+        {
+          "state": "D",
+          "dur_ms": 1.077917
+        },
+        {
+          "state": "R+",
+          "dur_ms": 0.329584
+        }
+      ]
+    },
+    {
+      "process_name": "/system/bin/cameraserver",
+      "thread_name": "/system/bin/cameraserver",
+      "tid": 2271,
+      "utid": 157,
+      "tracked_state_ms": 0.0,
+      "running_ms": 0.0,
+      "running_pct_of_states": null,
+      "runnable_count": 0,
+      "runnable_avg_ms": 0,
+      "runnable_p95_ms": 0,
+      "runnable_max_ms": 0,
+      "top_cpus": [],
+      "state_breakdown": []
+    },
+    {
+      "process_name": "com.sec.android.app.camera",
+      "thread_name": "roid.app.camera",
+      "tid": 21675,
+      "utid": 1060,
+      "tracked_state_ms": 7896.038,
+      "running_ms": 208.639,
+      "running_pct_of_states": 2.64,
+      "runnable_count": 674,
+      "runnable_avg_ms": 0.026,
+      "runnable_p95_ms": 0.046,
+      "runnable_max_ms": 3.329,
+      "top_cpus": [
+        {
+          "cpu": 6,
+          "run_ms": 106.441362
+        },
+        {
+          "cpu": 7,
+          "run_ms": 89.660673
+        },
+        {
+          "cpu": 0,
+          "run_ms": 5.137968
+        }
+      ],
+      "state_breakdown": [
+        {
+          "state": "S",
+          "dur_ms": 7659.664313
+        },
+        {
+          "state": "Running",
+          "dur_ms": 208.63891
+        },
+        {
+          "state": "R",
+          "dur_ms": 17.810473
+        },
+        {
+          "state": "D",
+          "dur_ms": 6.953072
+        },
+        {
+          "state": "R+",
+          "dur_ms": 2.971509
+        }
+      ]
+    },
+    {
+      "process_name": "com.sec.android.app.camera",
+      "thread_name": "RenderThread",
+      "tid": 21699,
+      "utid": 1145,
+      "tracked_state_ms": 1043.772,
+      "running_ms": 86.625,
+      "running_pct_of_states": 8.3,
+      "runnable_count": 207,
+      "runnable_avg_ms": 0.037,
+      "runnable_p95_ms": 0.121,
+      "runnable_max_ms": 0.963,
+      "top_cpus": [
+        {
+          "cpu": 7,
+          "run_ms": 17.672033
+        },
+        {
+          "cpu": 6,
+          "run_ms": 16.829893
+        },
+        {
+          "cpu": 4,
+          "run_ms": 14.612192
+        }
+      ],
+      "state_breakdown": [
+        {
+          "state": "S",
+          "dur_ms": 946.018285
+        },
+        {
+          "state": "Running",
+          "dur_ms": 86.625416
+        },
+        {
+          "state": "R",
+          "dur_ms": 7.697806
+        },
+        {
+          "state": "R+",
+          "dur_ms": 2.878126
+        },
+        {
+          "state": "D",
+          "dur_ms": 0.552345
+        }
+      ]
+    },
+    {
+      "process_name": "system_server",
+      "thread_name": "RenderThread",
+      "tid": 18985,
+      "utid": 1945,
+      "tracked_state_ms": 0.038,
+      "running_ms": 0.025,
+      "running_pct_of_states": 65.89,
+      "runnable_count": 1,
+      "runnable_avg_ms": 0.013,
+      "runnable_p95_ms": 0.013,
+      "runnable_max_ms": 0.013,
+      "top_cpus": [
+        {
+          "cpu": 7,
+          "run_ms": 0.024844
+        }
+      ],
+      "state_breakdown": [
+        {
+          "state": "Running",
+          "dur_ms": 0.024844
+        },
+        {
+          "state": "R",
+          "dur_ms": 0.012864
+        },
+        {
+          "state": "S",
+          "dur_ms": -1e-06
+        }
+      ]
+    },
+    {
+      "process_name": "com.sec.android.app.camera",
+      "thread_name": "CameraDeviceExe",
+      "tid": 21757,
+      "utid": 1377,
+      "tracked_state_ms": 7780.734,
+      "running_ms": 23.147,
+      "running_pct_of_states": 0.3,
+      "runnable_count": 348,
+      "runnable_avg_ms": 0.092,
+      "runnable_p95_ms": 0.394,
+      "runnable_max_ms": 3.532,
+      "top_cpus": [
+        {
+          "cpu": 0,
+          "run_ms": 6.020571
+        },
+        {
+          "cpu": 2,
+          "run_ms": 5.018384
+        },
+        {
+          "cpu": 3,
+          "run_ms": 3.36761
+        }
+      ],
+      "state_breakdown": [
+        {
+          "state": "S",
+          "dur_ms": 7723.602908
+        },
+        {
+          "state": "R",
+          "dur_ms": 32.115322
+        },
+        {
+          "state": "Running",
+          "dur_ms": 23.146612
+        },
+        {
+          "state": "R+",
+          "dur_ms": 1.869373
+        }
+      ]
+    },
+    {
+      "process_name": "com.sec.android.app.camera",
+      "thread_name": "PreviewSurfaceM",
+      "tid": 21717,
+      "utid": 1211,
+      "tracked_state_ms": 0.116,
+      "running_ms": 0.104,
+      "running_pct_of_states": 89.41,
+      "runnable_count": 1,
+      "runnable_avg_ms": 0.012,
+      "runnable_p95_ms": 0.012,
+      "runnable_max_ms": 0.012,
+      "top_cpus": [
+        {
+          "cpu": 2,
+          "run_ms": 0.10375
+        }
+      ],
+      "state_breakdown": [
+        {
+          "state": "Running",
+          "dur_ms": 0.10375
+        },
+        {
+          "state": "R",
+          "dur_ms": 0.012292
+        },
+        {
+          "state": "S",
+          "dur_ms": -1e-06
+        }
+      ]
+    }
+  ],
+  "process_cpu_distribution": [
+    {
+      "process_name": "/system/bin/cameraserver",
+      "total_run_ms": 386.135,
+      "cpu_dist": [
+        {
+          "cpu": 2,
+          "run_ms": 85.545985
+        },
+        {
+          "cpu": 1,
+          "run_ms": 84.770742
+        },
+        {
+          "cpu": 0,
+          "run_ms": 78.797827
+        },
+        {
+          "cpu": 4,
+          "run_ms": 39.896772
+        },
+        {
+          "cpu": 5,
+          "run_ms": 37.980461
+        },
+        {
+          "cpu": 3,
+          "run_ms": 37.130313
+        },
+        {
+          "cpu": 7,
+          "run_ms": 13.068289
+        },
+        {
+          "cpu": 6,
+          "run_ms": 8.944217
+        }
+      ]
+    },
+    {
+      "process_name": "/system/bin/surfaceflinger",
+      "total_run_ms": 1384.209,
+      "cpu_dist": [
+        {
+          "cpu": 2,
+          "run_ms": 272.195403
+        },
+        {
+          "cpu": 0,
+          "run_ms": 241.336365
+        },
+        {
+          "cpu": 1,
+          "run_ms": 236.166741
+        },
+        {
+          "cpu": 4,
+          "run_ms": 225.193435
+        },
+        {
+          "cpu": 5,
+          "run_ms": 219.842086
+        },
+        {
+          "cpu": 3,
+          "run_ms": 189.475002
+        }
+      ]
+    },
+    {
+      "process_name": "com.sec.android.app.camera",
+      "total_run_ms": 980.052,
+      "cpu_dist": [
+        {
+          "cpu": 7,
+          "run_ms": 164.683366
+        },
+        {
+          "cpu": 6,
+          "run_ms": 150.788124
+        },
+        {
+          "cpu": 2,
+          "run_ms": 147.469889
+        },
+        {
+          "cpu": 1,
+          "run_ms": 146.713391
+        },
+        {
+          "cpu": 0,
+          "run_ms": 118.008026
+        },
+        {
+          "cpu": 4,
+          "run_ms": 98.430799
+        },
+        {
+          "cpu": 5,
+          "run_ms": 77.935613
+        },
+        {
+          "cpu": 3,
+          "run_ms": 76.022976
+        }
+      ]
+    },
+    {
+      "process_name": "system_server",
+      "total_run_ms": 1002.079,
+      "cpu_dist": [
+        {
+          "cpu": 0,
+          "run_ms": 178.231601
+        },
+        {
+          "cpu": 2,
+          "run_ms": 174.20363
+        },
+        {
+          "cpu": 4,
+          "run_ms": 160.529014
+        },
+        {
+          "cpu": 1,
+          "run_ms": 140.102797
+        },
+        {
+          "cpu": 3,
+          "run_ms": 125.751627
+        },
+        {
+          "cpu": 5,
+          "run_ms": 116.817297
+        },
+        {
+          "cpu": 7,
+          "run_ms": 53.836472
+        },
+        {
+          "cpu": 6,
+          "run_ms": 52.607026
+        }
+      ]
+    }
+  ],
+  "cpufreq": [
+    {
+      "cpu": 0,
+      "min_khz": 556800.0,
+      "max_khz": 2918400.0
+    },
+    {
+      "cpu": 1,
+      "min_khz": 556800.0,
+      "max_khz": 2918400.0
+    },
+    {
+      "cpu": 2,
+      "min_khz": 556800.0,
+      "max_khz": 2918400.0
+    },
+    {
+      "cpu": 3,
+      "min_khz": 556800.0,
+      "max_khz": 2918400.0
+    },
+    {
+      "cpu": 4,
+      "min_khz": 556800.0,
+      "max_khz": 2918400.0
+    },
+    {
+      "cpu": 5,
+      "min_khz": 556800.0,
+      "max_khz": 2918400.0
+    },
+    {
+      "cpu": 6,
+      "min_khz": 1017600.0,
+      "max_khz": 3072000.0
+    },
+    {
+      "cpu": 7,
+      "min_khz": 1017600.0,
+      "max_khz": 3072000.0
+    }
+  ],
+  "worst_camera_runnable": [
+    {
+      "thread_name": "Thread-14",
+      "tid": 22312,
+      "runnable_ms": 4.076667,
+      "ts_s": 1214963.818397932
+    },
+    {
+      "thread_name": "binder:21675_2",
+      "tid": 21685,
+      "runnable_ms": 3.579375,
+      "ts_s": 1214961.944481214
+    },
+    {
+      "thread_name": "CameraDeviceExe",
+      "tid": 21757,
+      "runnable_ms": 3.532188,
+      "ts_s": 1214963.15081262
+    },
+    {
+      "thread_name": "Thread-14",
+      "tid": 22312,
+      "runnable_ms": 3.346146,
+      "ts_s": 1214962.477511943
+    },
+    {
+      "thread_name": "roid.app.camera",
+      "tid": 21675,
+      "runnable_ms": 3.329427,
+      "ts_s": 1214956.230359966
+    },
+    {
+      "thread_name": "Thread-14",
+      "tid": 22312,
+      "runnable_ms": 3.212187,
+      "ts_s": 1214963.417440068
+    },
+    {
+      "thread_name": "binder:21675_2",
+      "tid": 21685,
+      "runnable_ms": 2.650156,
+      "ts_s": 1214960.735315538
+    },
+    {
+      "thread_name": "Thread-14",
+      "tid": 22312,
+      "runnable_ms": 2.417656,
+      "ts_s": 1214963.21800887
+    },
+    {
+      "thread_name": "binder:21675_1",
+      "tid": 21684,
+      "runnable_ms": 2.309896,
+      "ts_s": 1214956.181177102
+    },
+    {
+      "thread_name": "binder:21675_2",
+      "tid": 21685,
+      "runnable_ms": 2.239323,
+      "ts_s": 1214959.710067309
+    },
+    {
+      "thread_name": "CameraDeviceExe",
+      "tid": 21757,
+      "runnable_ms": 2.1925,
+      "ts_s": 1214962.345781527
+    },
+    {
+      "thread_name": "BackgroundHandl",
+      "tid": 21710,
+      "runnable_ms": 2.040573,
+      "ts_s": 1214956.490629341
+    },
+    {
+      "thread_name": "binder:21675_1",
+      "tid": 21684,
+      "runnable_ms": 1.876718,
+      "ts_s": 1214956.139221998
+    },
+    {
+      "thread_name": "Thread-14",
+      "tid": 22312,
+      "runnable_ms": 1.770261,
+      "ts_s": 1214959.258610746
+    },
+    {
+      "thread_name": "InsetsAnimation",
+      "tid": 21779,
+      "runnable_ms": 1.720729,
+      "ts_s": 1214959.85823184
+    },
+    {
+      "thread_name": "binder:21675_1",
+      "tid": 21684,
+      "runnable_ms": 1.678646,
+      "ts_s": 1214963.688380068
+    },
+    {
+      "thread_name": "RxSchedulerPurg",
+      "tid": 22293,
+      "runnable_ms": 1.656094,
+      "ts_s": 1214962.688550901
+    },
+    {
+      "thread_name": "Thread-14",
+      "tid": 22312,
+      "runnable_ms": 1.57375,
+      "ts_s": 1214962.41835137
+    },
+    {
+      "thread_name": "Thread-14",
+      "tid": 22312,
+      "runnable_ms": 1.507188,
+      "ts_s": 1214959.517538715
+    },
+    {
+      "thread_name": "Background",
+      "tid": 21724,
+      "runnable_ms": 1.354531,
+      "ts_s": 1214963.154417933
+    }
+  ]
+}

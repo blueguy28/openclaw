@@ -1,0 +1,13 @@
+{
+  "scenario_name": "cuj-11-camera",
+  "scenario_label": "카메라 실행",
+  "task_type": "perfetto_frame_drop_check",
+  "selected_serial": "R3CX80PS25K",
+  "run_timestamp_utc": "20260514T071824Z",
+  "trace_path": "/home/user/.openclaw/workspace/perfetto_traces/cuj-11-camera-20260514T071824Z.perfetto-trace",
+  "process_csv_path": "/home/user/.openclaw/workspace/perfetto_reports/cuj-11-camera-20260514T071824Z-process-wall-duration.csv",
+  "frame_drop_csv_path": "/home/user/.openclaw/workspace/perfetto_reports/cuj-11-camera-20260514T071824Z-frame-drop-summary.csv",
+  "run_log_path": "/home/user/.openclaw/workspace/perfetto_runs/cuj-11-camera-20260514T071824Z-run.log",
+  "dropped_frame_count": 0,
+  "frame_drop_occurred": false
+}

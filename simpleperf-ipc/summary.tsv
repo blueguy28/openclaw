@@ -1,0 +1,4 @@
+scenario	package	launch	instructions	cpu_cycles	ipc	raw_file
+cuj-11-camera	com.sec.android.app.camera	am start -W -a android.media.action.STILL_IMAGE_CAMERA	38115733270	30452519032	1.2516	/home/user/.openclaw/workspace/simpleperf-ipc/raw/cuj-11-camera.txt
+cuj-13-browser	com.android.chrome	am start -W -a android.intent.action.VIEW -d https://www.example.com	4701217357	5825039886	0.8071	/home/user/.openclaw/workspace/simpleperf-ipc/raw/cuj-13-browser.txt
+cuj-14-maps	com.google.android.apps.maps	am start -W -a android.intent.action.VIEW -d 'geo:37.5665,126.9780?q=Seoul+Station'	4396208186	5743027328	0.7655	/home/user/.openclaw/workspace/simpleperf-ipc/raw/cuj-14-maps.txt

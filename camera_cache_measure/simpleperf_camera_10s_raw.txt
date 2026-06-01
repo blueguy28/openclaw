@@ -1,0 +1,9 @@
+Performance counter statistics:
+
+#       count  event_name                      # count / runtime
+   46,276,870  raw-l1d-cache-miss              # 577.546 K/sec
+            0  raw-l1d-cache-hit               # 0.000 /sec   
+  115,758,744  armv8_pmuv3/l2d_cache/          # 1.444 M/sec  
+    5,962,176  armv8_pmuv3/l2d_cache_refill/   # 74.391 K/sec 
+
+Total test time: 10.013221 seconds.

@@ -1,0 +1,5 @@
+Analyzing file:///home/user/.openclaw/workspace/captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.mp4
+Done discovering file:///home/user/.openclaw/workspace/captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.mp4
+Missing plugins
+ (gstreamer|1.0|gst-discoverer-1.0|H.264 (High Profile) decoder|decoder-video/x-h264, level=(string)5.2, profile=(string)high, colorimetry=(string)bt709)
+

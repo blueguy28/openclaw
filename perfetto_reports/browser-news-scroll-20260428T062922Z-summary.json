@@ -1,0 +1,120 @@
+{
+  "serial": "R3CX80PS25K",
+  "browser_package": "com.android.chrome",
+  "url": "https://m.yna.co.kr/",
+  "trace_path": "/home/user/.openclaw/workspace/perfetto_traces/browser-news-scroll-20260428T062922Z.perfetto-trace",
+  "report_txt": "/home/user/.openclaw/workspace/perfetto_reports/browser-news-scroll-20260428T062922Z-analysis.txt",
+  "report_json": "/home/user/.openclaw/workspace/perfetto_reports/browser-news-scroll-20260428T062922Z-summary.json",
+  "top_sched_csv": "/home/user/.openclaw/workspace/perfetto_reports/browser-news-scroll-20260428T062922Z-top-sched.csv",
+  "top_slices_csv": "/home/user/.openclaw/workspace/perfetto_reports/browser-news-scroll-20260428T062922Z-top-slices.csv",
+  "markers": [
+    {
+      "event": "swipe1_start",
+      "uptime_ns": 2851810280000000,
+      "coords": [
+        "540",
+        "1850",
+        "540",
+        "650",
+        "350"
+      ]
+    },
+    {
+      "event": "swipe1_end",
+      "uptime_ns": 2851810680000000
+    },
+    {
+      "event": "swipe2_start",
+      "uptime_ns": 2851811270000000,
+      "coords": [
+        "540",
+        "1750",
+        "540",
+        "500",
+        "420"
+      ]
+    },
+    {
+      "event": "swipe2_end",
+      "uptime_ns": 2851811750000000
+    },
+    {
+      "event": "swipe3_start",
+      "uptime_ns": 2851812590000000,
+      "coords": [
+        "540",
+        "1700",
+        "540",
+        "800",
+        "280"
+      ]
+    },
+    {
+      "event": "swipe3_end",
+      "uptime_ns": 2851812940000000
+    },
+    {
+      "event": "swipe4_start",
+      "uptime_ns": 2851813520000000,
+      "coords": [
+        "540",
+        "1800",
+        "540",
+        "900",
+        "500"
+      ]
+    },
+    {
+      "event": "swipe4_end",
+      "uptime_ns": 2851814090000000
+    }
+  ],
+  "metrics": {
+    "frame_count": 891,
+    "dropped_frame_count": 2,
+    "on_time_count": 0,
+    "late_present_count": 889,
+    "janky_count": 891,
+    "max_frame_dur_ms": 16.782,
+    "avg_frame_dur_ms": 11.751,
+    "scroll_start_ns": 2851810280000000,
+    "scroll_end_ns": 2851814090000000
+  },
+  "present_type_counts": {
+    "Late Present": 889,
+    "Dropped Frame": 2
+  },
+  "jank_type_counts": {
+    "Display HAL": 4,
+    "Dropped Frame": 2,
+    "SurfaceFlinger Stuffing": 676,
+    "App Deadline Missed, SurfaceFlinger Stuffing": 209
+  },
+  "browser_layer_counts": {
+    "TX - com.android.chrome/ChromeChildSurface#2632": 445
+  },
+  "actual_frame_timeline_columns": [
+    "arg_set_id",
+    "category",
+    "depth",
+    "display_frame_token",
+    "dur",
+    "gpu_composition",
+    "id",
+    "jank_score",
+    "jank_severity_type",
+    "jank_tag",
+    "jank_tag_experimental",
+    "jank_type",
+    "layer_name",
+    "name",
+    "on_time_finish",
+    "parent_id",
+    "prediction_type",
+    "present_type",
+    "surface_frame_token",
+    "track_id",
+    "ts",
+    "upid"
+  ]
+}

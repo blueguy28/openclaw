@@ -1,0 +1,6 @@
+Performance counter statistics:
+
+#      count  event_name   # count / runtime
+  33,220,337  cpu-cycles   # 0.004129 GHz
+
+Total test time: 1.004171 seconds.

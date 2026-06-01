@@ -1,0 +1,4 @@
+Trace: /home/user/.openclaw/workspace/captures/camera-video-perfetto-20260409T074827Z/camera-video-perfetto-20260409T074827Z.perfetto-trace
+Method: Perfetto sched table, summing scheduled slice duration per CPU with utid != 0 (exclude idle thread), divided by full trace_bounds duration.
+Trace window: 1214953950217415..1214964010167255 ns (10.059949840 s)
+Output CSV: /home/user/.openclaw/workspace/perfetto_reports/camera-video-perfetto-20260409T074827Z-per-cpu-load.csv

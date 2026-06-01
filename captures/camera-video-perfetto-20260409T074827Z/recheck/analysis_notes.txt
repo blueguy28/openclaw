@@ -1,0 +1,60 @@
+Re-analysis of camera-video-perfetto-20260409T074827Z
+====================================================
+
+Artifacts created in this folder:
+- timeline_montage.png
+- contact_2fps.png
+- contact_selected.png
+- frame_0.000s.png
+- frame_2.146s.png
+- frame_2.563s.png
+- frame_3.843s.png
+- frame_3.933s.png
+- frame_4.500s.png
+- first20/ (first decoded frames)
+
+Method
+------
+1. Used ffprobe to inspect per-frame timestamps/durations.
+2. Extracted stills at video times 0.000s, 2.146s, 2.563s, 3.8425s, 3.9331s, and 4.500s.
+3. Compared extracted frames numerically with PIL/ImageChops.
+
+Key frame-timing findings
+-------------------------
+- Total video duration: ~12.12 s
+- Total decoded frames: 254
+- Median frame duration after startup: ~16.9 ms
+- First decoded frame duration: 3.842522 s
+- Frame 2 starts at 3.842522 s
+
+Relevant per-frame timing at startup:
+- f01: t=0.000000, duration=3.842522 s
+- f02: t=3.842522, duration=0.090611 s
+- f03: t=3.933133, duration=0.007422 s
+- ...
+
+Correlation to Perfetto drop points
+-----------------------------------
+Target dropped-frame times from Perfetto:
+- ~2.146 s after trace start
+- ~2.563 s after trace start
+
+Assuming the MP4 timeline is aligned to the same capture start window, BOTH timestamps fall inside f01, because f01 remains on screen from 0.000 s through 3.842522 s.
+
+Direct image comparisons:
+- frame_2.146s vs frame_2.563s: identical (RMS diff 0.0)
+- frame_2.563s vs frame_3.843s: identical (RMS diff 0.0)
+
+Interpretation
+--------------
+- The visible content at both Perfetto drop instants is the same exact displayed frame.
+- There is no additional distinct visual hitch localized specifically between 2.146 s and 2.563 s in the MP4; the recording is already in a long startup hold/freeze during that whole interval.
+- The first visible change after that hold occurs only after ~3.84 s, and real motion becomes obvious later (by ~4.5 s the image differs strongly from 3.93 s).
+
+User-facing conclusion
+----------------------
+The two dropped frames Perfetto flagged at ~2.146 s and ~2.563 s do not appear as separate, human-noticeable micro-stutters in the screen recording. In the captured video, the display is already stuck on one frame for a much longer interval (~3.84 s total), so those individual drops are visually absorbed into that broader startup freeze. If a viewer notices anything, it would be the overall launch pause/frozen startup, not two distinct hitches at those exact moments.
+
+Caveat
+------
+This conclusion depends on the MP4 timeline reflecting the same capture start window as the Perfetto trace. The extracted stills strongly support that the relevant interval is visually static, but exact sub-frame alignment between trace time and encoded video time can still carry some uncertainty.

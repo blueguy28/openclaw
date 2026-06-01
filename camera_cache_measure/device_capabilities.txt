@@ -1,0 +1,210 @@
+=== uname/device ===
+SM-S936U
+16
+Linux localhost 6.6.98-android15-8-p1741c63-ud-abogkiS936USQU8CZCB-4k #1 SMP PREEMPT Wed Mar 18 08:50:59 UTC 2026 aarch64 Toybox
+
+=== simpleperf availability on device ===
+rc:0
+/system/bin/simpleperf
+
+=== pmu list grep cache ===
+List of hw-cache events:
+  # More cache events are available in `simpleperf list raw`.
+  L1-dcache-load-misses
+  L1-dcache-loads
+  L1-icache-load-misses
+  L1-icache-loads
+  cache-misses
+  cache-references
+  armv8_pmuv3/br_immed_retired/
+  armv8_pmuv3/br_mis_pred/
+  armv8_pmuv3/br_mis_pred_retired/
+  armv8_pmuv3/br_pred/
+  armv8_pmuv3/br_retired/
+  armv8_pmuv3/br_return_retired/
+  armv8_pmuv3/bus_access/
+  armv8_pmuv3/bus_cycles/
+  armv8_pmuv3/cid_write_retired/
+  armv8_pmuv3/cnt_cycles/
+  armv8_pmuv3/cpu_cycles/
+  armv8_pmuv3/dtlb_walk/
+  armv8_pmuv3/exc_return/
+  armv8_pmuv3/exc_taken/
+  armv8_pmuv3/inst_retired/
+  armv8_pmuv3/inst_spec/
+  armv8_pmuv3/itlb_walk/
+  armv8_pmuv3/l1d_cache/
+  armv8_pmuv3/l1d_cache_allocate/
+  armv8_pmuv3/l1d_cache_lmiss_rd/
+  armv8_pmuv3/l1d_cache_refill/
+  armv8_pmuv3/l1d_cache_wb/
+  armv8_pmuv3/l1d_tlb/
+  armv8_pmuv3/l1d_tlb_refill/
+  armv8_pmuv3/l1i_cache/
+  armv8_pmuv3/l1i_cache_lmiss/
+  armv8_pmuv3/l1i_cache_refill/
+  armv8_pmuv3/l1i_tlb/
+  armv8_pmuv3/l1i_tlb_refill/
+  armv8_pmuv3/l2d_cache/
+  armv8_pmuv3/l2d_cache_allocate/
+  armv8_pmuv3/l2d_cache_lmiss_rd/
+  armv8_pmuv3/l2d_cache_refill/
+  armv8_pmuv3/l2d_cache_wb/
+  armv8_pmuv3/l2d_tlb/
+  armv8_pmuv3/l2d_tlb_refill/
+  armv8_pmuv3/l3d_cache_allocate/
+  armv8_pmuv3/ld_retired/
+  armv8_pmuv3/mem_access/
+  armv8_pmuv3/memory_error/
+  armv8_pmuv3/op_retired/
+  armv8_pmuv3/op_spec/
+  armv8_pmuv3/pc_write_retired/
+  armv8_pmuv3/sample_collision/
+  armv8_pmuv3/sample_feed/
+  armv8_pmuv3/sample_filtrate/
+  armv8_pmuv3/sample_pop/
+  armv8_pmuv3/st_retired/
+  armv8_pmuv3/stall/
+  armv8_pmuv3/stall_backend/
+  armv8_pmuv3/stall_backend_mem/
+  armv8_pmuv3/stall_frontend/
+  armv8_pmuv3/stall_slot/
+  armv8_pmuv3/stall_slot_backend/
+  armv8_pmuv3/stall_slot_frontend/
+  armv8_pmuv3/ttbr_write_retired/
+  armv8_pmuv3/unaligned_ldst_retired/
+  raw-bus-access-not-shared (may supported on cpu 0-7)		# Bus access, not Normal, Cacheable, Shareable
+  raw-bus-access-shared (supported on cpu 0-7)		# Bus access, Normal, Cacheable, Shareable
+  raw-dsnp-hit-far (may supported on cpu 0-7)		# Snoop hit in far cache, data
+  raw-dsnp-hit-far-hwprf (may supported on cpu 0-7)		# Snoop hit in far cache, hardware data prefetch
+  raw-dsnp-hit-far-prf (may supported on cpu 0-7)		# Snoop hit in far cache, data preload or prefetch
+  raw-dsnp-hit-far-prfm (may supported on cpu 0-7)		# Snoop hit in far cache, software data preload
+  raw-dsnp-hit-far-rd (may supported on cpu 0-7)		# Snoop hit in far cache, demand data read
+  raw-dsnp-hit-far-rw (may supported on cpu 0-7)		# Snoop hit in far cache, demand data access
+  raw-dsnp-hit-far-wr (may supported on cpu 0-7)		# Snoop hit in far cache, demand data write
+  raw-dsnp-hit-near (may supported on cpu 0-7)		# Snoop hit in near cache, data
+  raw-dsnp-hit-near-hwprf (may supported on cpu 0-7)		# Snoop hit in near cache, hardware data prefetch
+  raw-dsnp-hit-near-prf (may supported on cpu 0-7)		# Snoop hit in near cache, data preload or prefetch
+  raw-dsnp-hit-near-prfm (may supported on cpu 0-7)		# Snoop hit in near cache, software data preload
+  raw-dsnp-hit-near-rd (may supported on cpu 0-7)		# Snoop hit in near cache, demand data read
+  raw-dsnp-hit-near-rw (may supported on cpu 0-7)		# Snoop hit in near cache, demand data access
+  raw-dsnp-hit-near-wr (may supported on cpu 0-7)		# Snoop hit in near cache, demand data write
+  raw-dsnp-hit-remote (may supported on cpu 0-7)		# Snoop hit in remote cache, data
+  raw-dsnp-hit-remote-hwprf (may supported on cpu 0-7)		# Snoop hit in remote cache, hardware data prefetch
+  raw-dsnp-hit-remote-prf (may supported on cpu 0-7)		# Snoop hit in remote cache, data preload or prefetch
+  raw-dsnp-hit-remote-prfm (may supported on cpu 0-7)		# Snoop hit in remote cache, software data preload
+  raw-dsnp-hit-remote-rd (may supported on cpu 0-7)		# Snoop hit in remote cache, demand data read
+  raw-dsnp-hit-remote-rw (may supported on cpu 0-7)		# Snoop hit in remote cache, demand data access
+  raw-dsnp-hit-remote-wr (may supported on cpu 0-7)		# Snoop hit in remote cache, demand data write
+  raw-dsnp-hitm-far-rd (may supported on cpu 0-7)		# Snoop hit in far cache, demand data read, modified
+  raw-dsnp-hitm-far-rw (may supported on cpu 0-7)		# Snoop hit in far cache, demand data access, modified
+  raw-dsnp-hitm-far-wr (may supported on cpu 0-7)		# Snoop hit in far cache, demand data write, modified
+  raw-dsnp-hitm-near-rd (may supported on cpu 0-7)		# Snoop hit in near cache, demand data read, modified
+  raw-dsnp-hitm-near-rw (may supported on cpu 0-7)		# Snoop hit in near cache, demand data access, modified
+  raw-dsnp-hitm-near-wr (may supported on cpu 0-7)		# Snoop hit in near cache, demand data write, modified
+  raw-dsnp-hitm-remote-rd (may supported on cpu 0-7)		# Snoop hit in remote cache, demand data read, modified
+  raw-dsnp-hitm-remote-rw (may supported on cpu 0-7)		# Snoop hit in remote cache, demand data access, modified
+  raw-dsnp-hitm-remote-wr (may supported on cpu 0-7)		# Snoop hit in remote cache, demand data write, modified
+  raw-isnp-hit-far (may supported on cpu 0-7)		# Snoop hit in far cache, instruction
+  raw-isnp-hit-far-hwprf (may supported on cpu 0-7)		# Snoop hit in far cache, hardware instruction prefetch
+  raw-isnp-hit-far-prf (may supported on cpu 0-7)		# Snoop hit in far cache, instruction preload or prefetch
+  raw-isnp-hit-far-prfm (may supported on cpu 0-7)		# Snoop hit in far cache, software instruction preload
+  raw-isnp-hit-far-rd (may supported on cpu 0-7)		# Snoop hit in far cache, demand instruction fetch
+  raw-isnp-hit-near (may supported on cpu 0-7)		# Snoop hit in near cache, instruction
+  raw-isnp-hit-near-hwprf (may supported on cpu 0-7)		# Snoop hit in near cache, hardware instruction prefetch
+  raw-isnp-hit-near-prf (may supported on cpu 0-7)		# Snoop hit in near cache, instruction preload or prefetch
+  raw-isnp-hit-near-prfm (may supported on cpu 0-7)		# Snoop hit in near cache, software instruction preload
+  raw-isnp-hit-near-rd (may supported on cpu 0-7)		# Snoop hit in near cache, demand instruction fetch
+  raw-isnp-hit-remote (may supported on cpu 0-7)		# Snoop hit in remote cache, instruction
+  raw-isnp-hit-remote-hwprf (may supported on cpu 0-7)		# Snoop hit in remote cache, hardware instruction prefetch
+  raw-isnp-hit-remote-prf (may supported on cpu 0-7)		# Snoop hit in remote cache, instruction preload or prefetch
+  raw-isnp-hit-remote-prfm (may supported on cpu 0-7)		# Snoop hit in remote cache, software instruction preload
+  raw-isnp-hit-remote-rd (may supported on cpu 0-7)		# Snoop hit in remote cache, demand instruction fetch
+  raw-l1d-cache (supported on cpu 0-7)		# Level 1 data cache access
+  raw-l1d-cache-allocate (may supported on cpu 0-7)		#  Level 1 data cache allocation without refill
+  raw-l1d-cache-hit (may supported on cpu 0-7)		# Level 1 data cache hit
+  raw-l1d-cache-hit-prfm (may supported on cpu 0-7)		# Level 1 data cache software preload hit
+  raw-l1d-cache-hit-rd (may supported on cpu 0-7)		# Level 1 data cache demand hit, read
+  raw-l1d-cache-hit-rd-fhwprf (may supported on cpu 0-7)		# Level 1 data cache demand first hit, read, fetched by hardware prefetcher
+  raw-l1d-cache-hit-rd-fprf (may supported on cpu 0-7)		# Level 1 data cache demand first hit, read, fetched by preload or prefetch
+  raw-l1d-cache-hit-rd-fprfm (may supported on cpu 0-7)		# Level 1 data cache demand first hit, read, fetched by software preload
+  raw-l1d-cache-hit-rw (may supported on cpu 0-7)		# Level 1 data cache demand access hit
+  raw-l1d-cache-hit-rw-fhwprf (may supported on cpu 0-7)		# Level 1 data cache demand access first hit, fetched by hardware prefetcher
+  raw-l1d-cache-hit-rw-fprf (may supported on cpu 0-7)		# Level 1 data cache demand access first hit, fetched by preload or prefetch
+  raw-l1d-cache-hit-rw-fprfm (may supported on cpu 0-7)		# Level 1 data cache demand access first hit, fetched by software preload
+  raw-l1d-cache-hit-wr (may supported on cpu 0-7)		# Level 1 data cache demand access hit, write
+  raw-l1d-cache-hit-wr-fhwprf (may supported on cpu 0-7)		# Level 1 data cache demand access first hit, write, fetched by hardware prefetcher
+  raw-l1d-cache-hit-wr-fprf (may supported on cpu 0-7)		# Level 1 data cache demand access first hit, write, fetched by preload or prefetch
+  raw-l1d-cache-hit-wr-fprfm (may supported on cpu 0-7)		# Level 1 data cache demand access first hit, write, fetched by software preload
+  raw-l1d-cache-hitm-rd (may supported on cpu 0-7)		# Level 1 data cache demand hit modified, read
+  raw-l1d-cache-hitm-rw (may supported on cpu 0-7)		# Level 1 data cache demand access hit modified
+  raw-l1d-cache-hitm-wr (may supported on cpu 0-7)		# Level 1 data cache demand access hit modified, write
+  raw-l1d-cache-hwprf (supported on cpu 0-7)		# Level 1 data cache hardware prefetch
+  raw-l1d-cache-inval (supported on cpu 0-7)		# Level 1 data cache invalidate
+  raw-l1d-cache-lmiss-rd (supported on cpu 0-7)		# Level 1 data cache long-latency read miss
+  raw-l1d-cache-miss (supported on cpu 0-7)		# Level 1 data cache demand access miss
+  raw-l1d-cache-prf (may supported on cpu 0-7)		# Level 1 data cache, preload or prefetch hit
+  raw-l1d-cache-prfm (may supported on cpu 0-7)		# Level 1 data cache software preload
+  raw-l1d-cache-rd (supported on cpu 0-7)		# Level 1 data cache access, read
+  raw-l1d-cache-refill (supported on cpu 0-7)		# Level 1 data cache refill
+  raw-l1d-cache-refill-hwprf (may supported on cpu 0-7)		# Level 1 data cache refill, hardware prefetch
+  raw-l1d-cache-refill-inner (supported on cpu 0-7)		# Level 1 data cache refill, inner
+  raw-l1d-cache-refill-outer (supported on cpu 0-7)		# Level 1 data cache refill, outer
+  raw-l1d-cache-refill-prf (may supported on cpu 0-7)		# Level 1 data cache refill, preload or prefetch hit
+  raw-l1d-cache-refill-prfm (may supported on cpu 0-7)		# Level 1 data cache refill, software preload
+  raw-l1d-cache-refill-rd (supported on cpu 0-7)		# Level 1 data cache refill, read
+  raw-l1d-cache-refill-wr (supported on cpu 0-7)		# Level 1 data cache refill, write
+  raw-l1d-cache-rw (supported on cpu 0-7)		# Level 1 data cache demand access
+  raw-l1d-cache-wb (supported on cpu 0-7)		#  Level 1 data cache write-back
+  raw-l1d-cache-wb-clean (supported on cpu 0-7)		# Level 1 data cache write-back, cleaning and coherency
+  raw-l1d-cache-wb-victim (supported on cpu 0-7)		# Level 1 data cache write-back, victim
+  raw-l1d-cache-wr (supported on cpu 0-7)		# Level 1 data cache access, write
+  raw-l1d-lfb-hit-rd (may supported on cpu 0-7)		# Level 1 data cache demand line-fill buffer hit, read
+  raw-l1d-lfb-hit-rd-fhwprf (may supported on cpu 0-7)		# Level 1 data cache demand line-fill buffer first hit, read, recently fetched by hardware prefetcher
+  raw-l1d-lfb-hit-rd-fprf (may supported on cpu 0-7)		# Level 1 data cache demand line-fill buffer first hit, read, recently fetched by preload or prefetch
+  raw-l1d-lfb-hit-rd-fprfm (may supported on cpu 0-7)		# Level 1 data cache demand line-fill buffer first hit, read, recently fetched by software preload
+  raw-l1d-lfb-hit-rw (may supported on cpu 0-7)		# Level 1 data cache demand access line-fill buffer hit
+  raw-l1d-lfb-hit-rw-fhwprf (may supported on cpu 0-7)		# Level 1 data cache demand access line-fill buffer first hit, recently fetched by hardware prefetcher
+  raw-l1d-lfb-hit-rw-fprf (may supported on cpu 0-7)		# Level 1 data cache demand access line-fill buffer first hit, recently fetched by preload or prefetch
+  raw-l1d-lfb-hit-rw-fprfm (may supported on cpu 0-7)		# Level 1 data cache demand access line-fill buffer first hit, recently fetched by software preload
+  raw-l1d-lfb-hit-wr (may supported on cpu 0-7)		# Level 1 data cache demand access line-fill buffer hit, write
+  raw-l1d-lfb-hit-wr-fhwprf (may supported on cpu 0-7)		# Level 1 data cache demand access line-fill buffer first hit, write, recently fetched by hardware prefetcher
+  raw-l1d-lfb-hit-wr-fprf (may supported on cpu 0-7)		# Level 1 data cache demand access line-fill buffer first hit, write, recently fetched by preload or prefetch
+  raw-l1d-lfb-hit-wr-fprfm (may supported on cpu 0-7)		# Level 1 data cache demand access line-fill buffer first hit, write, recently fetched by software preload
+  raw-l1d-tlb (supported on cpu 0-7)		# Level 1 data TLB access
+  raw-l1d-tlb-prfm (may supported on cpu 0-7)		# Level 1 data TLB software preload
+  raw-l1d-tlb-rd (supported on cpu 0-7)		# Level 1 data TLB access, read
+  raw-l1d-tlb-refill (supported on cpu 0-7)		# Level 1 data TLB refill
+  raw-l1d-tlb-refill-rd (supported on cpu 0-7)		# Level 1 data TLB refill, read
+  raw-l1d-tlb-refill-wr (supported on cpu 0-7)		# Level 1 data TLB refill, write
+  raw-l1d-tlb-rw (supported on cpu 0-7)		# Level 1 data TLB demand access
+  raw-l1d-tlb-wr (supported on cpu 0-7)		# Level 1 data TLB access, write
+  raw-l1i-cache (supported on cpu 0-7)		#  Level 1 instruction cache access 
+  raw-l1i-cache-hit (may supported on cpu 0-7)		# Level 1 instruction cache hit
+  raw-l1i-cache-hit-prfm (may supported on cpu 0-7)		# Level 1 instruction cache software preload hit
+  raw-l1i-cache-hit-rd (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch hit
+  raw-l1i-cache-hit-rd-fhwprf (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch first hit, fetched by hardware prefetcher
+  raw-l1i-cache-hit-rd-fprf (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch first hit, fetched by preload or prefetch
+  raw-l1i-cache-hit-rd-fprfm (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch first hit, fetched by software preload
+  raw-l1i-cache-hwprf (supported on cpu 0-7)		# Level 1 instruction cache hardware prefetch
+  raw-l1i-cache-lmiss (supported on cpu 0-7)		# Level 1 instruction cache long-latency miss
+  raw-l1i-cache-prf (may supported on cpu 0-7)		# Level 1 instruction cache, preload or prefetch hit
+  raw-l1i-cache-prfm (may supported on cpu 0-7)		# Level 1 instruction cache software preload
+  raw-l1i-cache-rd (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch
+  raw-l1i-cache-refill (supported on cpu 0-7)		# Level 1 instruction cache refill
+  raw-l1i-cache-refill-hwprf (may supported on cpu 0-7)		# Level 1 instruction cache refill, hardware prefetch
+  raw-l1i-cache-refill-prf (may supported on cpu 0-7)		# Level 1 instruction cache refill, preload or prefetch hit
+  raw-l1i-cache-refill-prfm (may supported on cpu 0-7)		# Level 1 instruction cache refill, software preload
+  raw-l1i-lfb-hit-rd (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch line-fill buffer hit
+  raw-l1i-lfb-hit-rd-fhwprf (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch line-fill buffer first hit, recently fetched by hardware prefetcher
+  raw-l1i-lfb-hit-rd-fprf (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch line-fill buffer first hit, recently fetched by preload or prefetch
+  raw-l1i-lfb-hit-rd-fprfm (may supported on cpu 0-7)		# Level 1 instruction cache demand fetch line-fill buffer first hit, recently fetched by software preload
+  raw-l1i-tlb-refill (supported on cpu 0-7)		# Level 1 instruction TLB refill
+  raw-l2d-cache (supported on cpu 0-7)		#  Level 2 data cache access
+  raw-l2d-cache-allocate (supported on cpu 0-7)		# Level 2 data cache allocation without refill
+  raw-l2d-cache-hit (may supported on cpu 0-7)		# Level 2 data cache hit
+  raw-l2d-cache-hit-prfm (may supported on cpu 0-7)		# Level 2 data cache software preload hit
+  raw-l2d-cache-hit-rd (may supported on cpu 0-7)		# Level 2 data cache demand hit, read
+  raw-l2d-cache-hit-rd-fhwprf (may supported on cpu 0-7)		# Level 2 data cache demand first hit, read, fetched by hardware prefetcher
+  raw-l2d-cache-hit-rd-fprf (may supported on cpu 0-7)		# Level 2 data cache demand first hit, read, fetched by preload or prefetch
+  raw-l2d-cache-hit-rd-fprfm (may supported on cpu 0-7)		# Level 2 data cache demand first hit, read, fetched by software preload
